@@ -1,25 +1,89 @@
 {
- "built": "2026-11-30 10:02 UTC",
+ "built": "2026-12-01 17:35 UTC",
  "window_days": 30,
  "last_run": {
-  "date": "2026-11-30",
-  "since": "2026-11-29",
+  "date": "2026-12-01",
+  "since": "2026-11-30",
   "items": [
    {
     "kind": "link_added",
-    "src": "AS20771",
-    "dst": "AS209663",
-    "text": "iLink Ltd (AS209663) now takes transit from Caucasus Online Ltd. (AS20771), confirmed over 2 runs"
+    "src": "AS12735",
+    "dst": "AS218079",
+    "text": "Azerlotereya Open Joint Stock Company (AS218079) now takes transit from TurkNet Iletisim Hizmetleri A.S. (AS12735), confirmed over 2 runs"
    },
    {
     "kind": "link_added",
-    "src": "AS57463",
-    "dst": "AS198150",
-    "text": "SIACOM JSC (AS198150) now takes transit from NetIX Communications JSC (AS57463), confirmed over 2 runs"
+    "src": "AS33891",
+    "dst": "AS196925",
+    "text": "Azertelecom LLC (AS196925) now takes transit from Core-Backbone GmbH (AS33891), confirmed over 2 runs"
+   },
+   {
+    "kind": "link_removed",
+    "src": "AS1103",
+    "dst": "AS29049",
+    "text": "Delta Telecom Ltd (AS29049) no longer takes transit from SURF B.V. (AS1103), confirmed over 2 runs"
+   },
+   {
+    "kind": "link_removed",
+    "src": "AS213958",
+    "dst": "AS218346",
+    "text": "Nariman Mammadov (AS218346) no longer takes transit from Furkan Kasap trading as Phoenix Sunucum Internet Hizmetleri (AS213958), confirmed over 2 runs"
+   },
+   {
+    "kind": "link_removed",
+    "src": "AS47692",
+    "dst": "AS29049",
+    "text": "Delta Telecom Ltd (AS29049) no longer takes transit from Nessus GmbH (AS47692), confirmed over 2 runs"
+   },
+   {
+    "kind": "link_removed",
+    "src": "AS60068",
+    "dst": "AS29049",
+    "text": "Delta Telecom Ltd (AS29049) no longer takes transit from Datacamp Limited (AS60068), confirmed over 2 runs"
+   },
+   {
+    "kind": "asn_new",
+    "src": "AS217951",
+    "text": "New ASN in the list: LLC CLICKUSTA (AS217951)"
    }
   ]
  },
  "recent": [
+  {
+   "date": "2026-12-01",
+   "kind": "asn_new",
+   "text": "New ASN in the list: LLC CLICKUSTA (AS217951)"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "link_removed",
+   "text": "Delta Telecom Ltd (AS29049) no longer takes transit from Datacamp Limited (AS60068), confirmed over 2 runs"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "link_removed",
+   "text": "Delta Telecom Ltd (AS29049) no longer takes transit from Nessus GmbH (AS47692), confirmed over 2 runs"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "link_removed",
+   "text": "Nariman Mammadov (AS218346) no longer takes transit from Furkan Kasap trading as Phoenix Sunucum Internet Hizmetleri (AS213958), confirmed over 2 runs"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "link_removed",
+   "text": "Delta Telecom Ltd (AS29049) no longer takes transit from SURF B.V. (AS1103), confirmed over 2 runs"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "link_added",
+   "text": "Azertelecom LLC (AS196925) now takes transit from Core-Backbone GmbH (AS33891), confirmed over 2 runs"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "link_added",
+   "text": "Azerlotereya Open Joint Stock Company (AS218079) now takes transit from TurkNet Iletisim Hizmetleri A.S. (AS12735), confirmed over 2 runs"
+  },
   {
    "date": "2026-11-30",
    "kind": "link_added",
@@ -36,9 +100,14 @@
    "text": "RETN Limited (AS9002) no longer takes transit from Arpinet LLC (AS201986), confirmed over 2 runs"
   },
   {
-   "date": "2026-11-30",
+   "date": "2026-11-29",
    "kind": "link_added",
-   "text": "iLink Ltd (AS209663) now takes transit from Caucasus Online Ltd. (AS20771), confirmed over 2 runs"
+   "text": "Arpinet LLC (AS201986) now takes transit from RETN Limited (AS9002), confirmed over 2 runs"
+  },
+  {
+   "date": "2026-11-29",
+   "kind": "link_added",
+   "text": "DoLifeBetter LLC (AS218702) now takes transit from GTHost (AS63023), confirmed over 2 runs"
   },
   {
    "date": "2026-11-28",
