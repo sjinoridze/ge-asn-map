@@ -930,3 +930,6 @@
 2026-12-01	link_removed	Delta Telecom Ltd (AS29049) no longer takes transit from Nessus GmbH (AS47692), confirmed over 2 runs
 2026-12-01	link_removed	Delta Telecom Ltd (AS29049) no longer takes transit from Datacamp Limited (AS60068), confirmed over 2 runs
 2026-12-01	asn_new	New ASN in the list: LLC CLICKUSTA (AS217951)
+2026-12-02	link_added	Ucom CJSC (AS8932) now takes transit from NTS workspace AG (AS15576), confirmed over 2 runs
+2026-12-02	asn_new	New ASN in the list: APPA TECH LLC (AS217924)
+2026-12-02	asn_up	Information Systems Authority State Body (AS217965) started announcing routes
