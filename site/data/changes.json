@@ -1,29 +1,35 @@
 {
- "built": "2026-12-02 22:49 UTC",
+ "built": "2026-12-04 02:06 UTC",
  "window_days": 30,
  "last_run": {
-  "date": "2026-12-02",
-  "since": "2026-12-01",
+  "date": "2026-12-04",
+  "since": "2026-12-02",
   "items": [
    {
     "kind": "link_added",
-    "src": "AS15576",
-    "dst": "AS8932",
-    "text": "Ucom CJSC (AS8932) now takes transit from NTS workspace AG (AS15576), confirmed over 2 runs"
+    "src": "AS212895",
+    "dst": "AS218346",
+    "text": "Nariman Mammadov (AS218346) now takes transit from Johannes Ernst (AS212895), confirmed over 2 runs"
    },
    {
-    "kind": "asn_new",
-    "src": "AS217924",
-    "text": "New ASN in the list: APPA TECH LLC (AS217924)"
-   },
-   {
-    "kind": "asn_up",
-    "src": "AS217965",
-    "text": "Information Systems Authority State Body (AS217965) started announcing routes"
+    "kind": "link_added",
+    "src": "AS4230",
+    "dst": "AS196925",
+    "text": "Azertelecom LLC (AS196925) now takes transit from CLARO S.A. (AS4230), confirmed over 2 runs"
    }
   ]
  },
  "recent": [
+  {
+   "date": "2026-12-04",
+   "kind": "link_added",
+   "text": "Azertelecom LLC (AS196925) now takes transit from CLARO S.A. (AS4230), confirmed over 2 runs"
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "link_added",
+   "text": "Nariman Mammadov (AS218346) now takes transit from Johannes Ernst (AS212895), confirmed over 2 runs"
+  },
   {
    "date": "2026-12-02",
    "kind": "asn_up",
@@ -4678,26 +4684,6 @@
    "date": "2026-11-05",
    "kind": "link_added",
    "text": "Vsem Network LLC (AS218322) now takes transit from dataforest GmbH (AS58212), confirmed over 2 runs"
-  },
-  {
-   "date": "2026-11-03",
-   "kind": "link_removed",
-   "text": "Tochka Network LLC (AS207359) no longer seen taking transit from dataforest GmbH (AS58212)"
-  },
-  {
-   "date": "2026-11-02",
-   "kind": "link_removed",
-   "text": "Gonet LLC Tbilisi, Georgia (AS215348) no longer seen taking transit from PC MAX LLC (AS214176)"
-  },
-  {
-   "date": "2026-11-02",
-   "kind": "link_added",
-   "text": "Administration of the President of Georgia (AS57445) now takes transit from LLC Skytel (AS49628)"
-  },
-  {
-   "date": "2026-11-02",
-   "kind": "link_added",
-   "text": "LEPL Digital Governance Agency (AS200568) now takes transit from JSC Silknet (AS35805)"
   }
  ]
 }
