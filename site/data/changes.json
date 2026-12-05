@@ -1,25 +1,23 @@
 {
- "built": "2026-12-04 02:06 UTC",
+ "built": "2026-12-05 09:13 UTC",
  "window_days": 30,
  "last_run": {
-  "date": "2026-12-04",
-  "since": "2026-12-02",
+  "date": "2026-12-05",
+  "since": "2026-12-04",
   "items": [
    {
-    "kind": "link_added",
-    "src": "AS212895",
-    "dst": "AS218346",
-    "text": "Nariman Mammadov (AS218346) now takes transit from Johannes Ernst (AS212895), confirmed over 2 runs"
-   },
-   {
-    "kind": "link_added",
-    "src": "AS4230",
-    "dst": "AS196925",
-    "text": "Azertelecom LLC (AS196925) now takes transit from CLARO S.A. (AS4230), confirmed over 2 runs"
+    "kind": "asn_new",
+    "src": "AS216127",
+    "text": "New ASN in the list: nuxt.cloud hosting provider (AS216127)"
    }
   ]
  },
  "recent": [
+  {
+   "date": "2026-12-05",
+   "kind": "asn_new",
+   "text": "New ASN in the list: nuxt.cloud hosting provider (AS216127)"
+  },
   {
    "date": "2026-12-04",
    "kind": "link_added",
