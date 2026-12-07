@@ -936,3 +936,8 @@
 2026-12-04	link_added	Nariman Mammadov (AS218346) now takes transit from Johannes Ernst (AS212895), confirmed over 2 runs
 2026-12-04	link_added	Azertelecom LLC (AS196925) now takes transit from CLARO S.A. (AS4230), confirmed over 2 runs
 2026-12-05	asn_new	New ASN in the list: nuxt.cloud hosting provider (AS216127)
+2026-12-07	link_added	Delta Telecom Ltd (AS29049) now takes transit from Nessus GmbH (AS47692), confirmed over 2 runs
+2026-12-07	link_added	Azertelecom LLC (AS196925) now takes transit from Administracion Nacional de Telecomunicaciones (AS6057), confirmed over 2 runs
+2026-12-07	link_removed	EMIRASLAN EMIRASLANOV (AS219310) no longer takes transit from Packet Loss LTD (AS202831), confirmed over 2 runs
+2026-12-07	link_removed	Azertelecom LLC (AS196925) no longer takes transit from Core-Backbone GmbH (AS33891), confirmed over 2 runs
+2026-12-07	link_removed	EMIRASLAN EMIRASLANOV (AS215017) no longer takes transit from GoCodeIT Inc (AS835), confirmed over 2 runs
