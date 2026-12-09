@@ -1,53 +1,10 @@
 {
- "built": "2026-12-09 04:10 UTC",
+ "built": "2026-12-09 12:53 UTC",
  "window_days": 30,
  "last_run": {
   "date": "2026-12-09",
-  "since": "2026-12-07",
-  "items": [
-   {
-    "kind": "link_added",
-    "src": "AS25198",
-    "dst": "AS219010",
-    "text": "Prosto Solution LLC (AS219010) now takes transit from INTERKVM HOST SRL (AS25198), confirmed over 2 runs"
-   },
-   {
-    "kind": "link_added",
-    "src": "AS9002",
-    "dst": "AS200823",
-    "text": "MHost LLC (AS200823) now takes transit from RETN Limited (AS9002), confirmed over 2 runs"
-   },
-   {
-    "kind": "link_removed",
-    "src": "AS16010",
-    "dst": "AS215647",
-    "text": "Asia Net LLC (AS215647) no longer takes transit from Magticom Ltd. (AS16010), confirmed over 2 runs"
-   },
-   {
-    "kind": "link_removed",
-    "src": "AS35805",
-    "dst": "AS205173",
-    "text": "JSC Georgian Railway (AS205173) no longer takes transit from JSC Silknet (AS35805), confirmed over 2 runs"
-   },
-   {
-    "kind": "link_removed",
-    "src": "AS35805",
-    "dst": "AS211322",
-    "text": "GENET LTD (AS211322) no longer takes transit from JSC Silknet (AS35805), confirmed over 2 runs"
-   },
-   {
-    "kind": "link_removed",
-    "src": "AS58212",
-    "dst": "AS207359",
-    "text": "Tochka Network LLC (AS207359) no longer takes transit from dataforest GmbH (AS58212), confirmed over 2 runs"
-   },
-   {
-    "kind": "link_removed",
-    "src": "AS6797",
-    "dst": "AS35805",
-    "text": "JSC Silknet (AS35805) no longer takes transit from GlobalConnect AB (AS6797), confirmed over 2 runs"
-   }
-  ]
+  "since": "2026-12-09",
+  "items": []
  },
  "recent": [
   {
