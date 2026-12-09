@@ -1,111 +1,89 @@
 {
- "built": "2026-12-08 11:58 UTC",
+ "built": "2026-12-09 04:10 UTC",
  "window_days": 30,
  "last_run": {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "since": "2026-12-07",
   "items": [
    {
     "kind": "link_added",
-    "src": "AS12859",
-    "dst": "AS12297",
-    "text": "Telecom Armenia OJSC (AS12297) now takes transit from BIT BV (AS12859), confirmed over 2 runs"
+    "src": "AS25198",
+    "dst": "AS219010",
+    "text": "Prosto Solution LLC (AS219010) now takes transit from INTERKVM HOST SRL (AS25198), confirmed over 2 runs"
    },
    {
     "kind": "link_added",
-    "src": "AS15958",
-    "dst": "AS12297",
-    "text": "Telecom Armenia OJSC (AS12297) now takes transit from CETIN Ltd. Belgrade (AS15958), confirmed over 2 runs"
+    "src": "AS9002",
+    "dst": "AS200823",
+    "text": "MHost LLC (AS200823) now takes transit from RETN Limited (AS9002), confirmed over 2 runs"
    },
    {
-    "kind": "link_added",
-    "src": "AS201986",
-    "dst": "AS215416",
-    "text": "VIGEN PETROSYAN trading as \"SAMVELI\" (AS215416) now takes transit from Arpinet LLC (AS201986), confirmed over 2 runs"
+    "kind": "link_removed",
+    "src": "AS16010",
+    "dst": "AS215647",
+    "text": "Asia Net LLC (AS215647) no longer takes transit from Magticom Ltd. (AS16010), confirmed over 2 runs"
    },
    {
-    "kind": "link_added",
-    "src": "AS37100",
-    "dst": "AS12297",
-    "text": "Telecom Armenia OJSC (AS12297) now takes transit from SEACOM Limited (AS37100), confirmed over 2 runs"
+    "kind": "link_removed",
+    "src": "AS35805",
+    "dst": "AS205173",
+    "text": "JSC Georgian Railway (AS205173) no longer takes transit from JSC Silknet (AS35805), confirmed over 2 runs"
    },
    {
-    "kind": "link_added",
-    "src": "AS41327",
-    "dst": "AS8932",
-    "text": "Ucom CJSC (AS8932) now takes transit from Fiber Telecom S.p.A. (AS41327), confirmed over 2 runs"
+    "kind": "link_removed",
+    "src": "AS35805",
+    "dst": "AS211322",
+    "text": "GENET LTD (AS211322) no longer takes transit from JSC Silknet (AS35805), confirmed over 2 runs"
    },
    {
-    "kind": "link_added",
-    "src": "AS49418",
-    "dst": "AS216127",
-    "text": "nuxt.cloud hosting provider (AS216127) now takes transit from NETSHIELD LTD (AS49418), confirmed over 2 runs"
+    "kind": "link_removed",
+    "src": "AS58212",
+    "dst": "AS207359",
+    "text": "Tochka Network LLC (AS207359) no longer takes transit from dataforest GmbH (AS58212), confirmed over 2 runs"
    },
    {
-    "kind": "link_added",
-    "src": "AS49800",
-    "dst": "AS217965",
-    "text": "Information Systems Authority State Body (AS217965) now takes transit from GNC-Alfa CJSC (AS49800), confirmed over 2 runs"
-   },
-   {
-    "kind": "link_added",
-    "src": "AS61049",
-    "dst": "AS12297",
-    "text": "Telecom Armenia OJSC (AS12297) now takes transit from Exascale Ltd (AS61049), confirmed over 2 runs"
-   },
-   {
-    "kind": "link_added",
-    "src": "AS9198",
-    "dst": "AS12297",
-    "text": "Telecom Armenia OJSC (AS12297) now takes transit from JSC Kazakhtelecom (AS9198), confirmed over 2 runs"
+    "kind": "link_removed",
+    "src": "AS6797",
+    "dst": "AS35805",
+    "text": "JSC Silknet (AS35805) no longer takes transit from GlobalConnect AB (AS6797), confirmed over 2 runs"
    }
   ]
  },
  "recent": [
   {
-   "date": "2026-12-08",
-   "kind": "link_added",
-   "text": "Telecom Armenia OJSC (AS12297) now takes transit from JSC Kazakhtelecom (AS9198), confirmed over 2 runs"
+   "date": "2026-12-09",
+   "kind": "link_removed",
+   "text": "JSC Silknet (AS35805) no longer takes transit from GlobalConnect AB (AS6797), confirmed over 2 runs"
   },
   {
-   "date": "2026-12-08",
-   "kind": "link_added",
-   "text": "Telecom Armenia OJSC (AS12297) now takes transit from Exascale Ltd (AS61049), confirmed over 2 runs"
+   "date": "2026-12-09",
+   "kind": "link_removed",
+   "text": "Tochka Network LLC (AS207359) no longer takes transit from dataforest GmbH (AS58212), confirmed over 2 runs"
   },
   {
-   "date": "2026-12-08",
-   "kind": "link_added",
-   "text": "Information Systems Authority State Body (AS217965) now takes transit from GNC-Alfa CJSC (AS49800), confirmed over 2 runs"
+   "date": "2026-12-09",
+   "kind": "link_removed",
+   "text": "GENET LTD (AS211322) no longer takes transit from JSC Silknet (AS35805), confirmed over 2 runs"
   },
   {
-   "date": "2026-12-08",
-   "kind": "link_added",
-   "text": "nuxt.cloud hosting provider (AS216127) now takes transit from NETSHIELD LTD (AS49418), confirmed over 2 runs"
+   "date": "2026-12-09",
+   "kind": "link_removed",
+   "text": "JSC Georgian Railway (AS205173) no longer takes transit from JSC Silknet (AS35805), confirmed over 2 runs"
   },
   {
-   "date": "2026-12-08",
-   "kind": "link_added",
-   "text": "Ucom CJSC (AS8932) now takes transit from Fiber Telecom S.p.A. (AS41327), confirmed over 2 runs"
+   "date": "2026-12-09",
+   "kind": "link_removed",
+   "text": "Asia Net LLC (AS215647) no longer takes transit from Magticom Ltd. (AS16010), confirmed over 2 runs"
   },
   {
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "kind": "link_added",
-   "text": "Telecom Armenia OJSC (AS12297) now takes transit from SEACOM Limited (AS37100), confirmed over 2 runs"
+   "text": "MHost LLC (AS200823) now takes transit from RETN Limited (AS9002), confirmed over 2 runs"
   },
   {
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "kind": "link_added",
-   "text": "VIGEN PETROSYAN trading as \"SAMVELI\" (AS215416) now takes transit from Arpinet LLC (AS201986), confirmed over 2 runs"
-  },
-  {
-   "date": "2026-12-08",
-   "kind": "link_added",
-   "text": "Telecom Armenia OJSC (AS12297) now takes transit from CETIN Ltd. Belgrade (AS15958), confirmed over 2 runs"
-  },
-  {
-   "date": "2026-12-08",
-   "kind": "link_added",
-   "text": "Telecom Armenia OJSC (AS12297) now takes transit from BIT BV (AS12859), confirmed over 2 runs"
+   "text": "Prosto Solution LLC (AS219010) now takes transit from INTERKVM HOST SRL (AS25198), confirmed over 2 runs"
   },
   {
    "date": "2026-12-07",
