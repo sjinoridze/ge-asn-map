@@ -948,3 +948,25 @@
 2026-12-09	link_removed	GENET LTD (AS211322) no longer takes transit from JSC Silknet (AS35805), confirmed over 2 runs
 2026-12-09	link_removed	Tochka Network LLC (AS207359) no longer takes transit from dataforest GmbH (AS58212), confirmed over 2 runs
 2026-12-09	link_removed	JSC Silknet (AS35805) no longer takes transit from GlobalConnect AB (AS6797), confirmed over 2 runs
+2026-12-10	link_added	Flexnet LLC (AS205547) now takes transit from Azertelecom LLC (AS196925), confirmed over 2 runs
+2026-12-10	link_added	Delta Telecom Ltd (AS29049) now takes transit from Nine Internet Solutions AG (AS29691), confirmed over 2 runs
+2026-12-10	link_added	Delta Telecom Ltd (AS29049) now takes transit from Angola Cables (AS37468), confirmed over 2 runs
+2026-12-10	link_added	Delta Telecom Ltd (AS29049) now takes transit from Stadtwerke Feldkirch (AS48362), confirmed over 2 runs
+2026-12-10	link_added	Delta Telecom Ltd (AS29049) now takes transit from FBW NETWORKS SAS (AS49434), confirmed over 2 runs
+2026-12-10	link_added	Delta Telecom Ltd (AS29049) now takes transit from Administracion Nacional de Telecomunicaciones (AS6057), confirmed over 2 runs
+2026-12-10	link_added	Delta Telecom Ltd (AS29049) now takes transit from Iway AG (AS8758), confirmed over 2 runs
+2026-12-10	link_removed	Delta Telecom Ltd (AS29049) no longer takes transit from Pakistan Telecommuication company limited (AS17557), confirmed over 2 runs
+2026-12-10	link_removed	STATE SERVICE OF SPECIAL COMMUNICATION AND INFORMATION SECURITY OF THE REPUBLIC OF AZERBAIJAN (AS206977) no longer takes transit from Radware Ltd (AS198949), confirmed over 2 runs
+2026-12-10	link_removed	Flexnet LLC (AS205547) no longer takes transit from IZONE LLC (AS200154), confirmed over 2 runs
+2026-12-10	link_removed	GO LINE LLC (AS214990) no longer takes transit from AzFiberNet LLC (AS203971), confirmed over 2 runs
+2026-12-10	link_removed	EMIRASLAN EMIRASLANOV (AS215017) no longer takes transit from Lungu Stefan Gabriel (AS205941), confirmed over 2 runs
+2026-12-10	link_removed	Connect CJSC (AS41997) no longer takes transit from A2Z Technologies CJSC (AS211995), confirmed over 2 runs
+2026-12-10	link_removed	Sindad Network Technology PJSC (AS48551) no longer takes transit from Delta Telecom Ltd (AS29049), confirmed over 2 runs
+2026-12-10	link_removed	Opened Joint Stock Company Tojiktelecom (AS51346) no longer takes transit from Delta Telecom Ltd (AS29049), confirmed over 2 runs
+2026-12-10	link_removed	Government Communications Network (AS55330) no longer takes transit from Delta Telecom Ltd (AS29049), confirmed over 2 runs
+2026-12-10	link_removed	Delta Telecom Ltd (AS29049) no longer takes transit from Eurofiber Nederland BV (AS39686), confirmed over 2 runs
+2026-12-10	link_removed	Rahat Telecom LLC (AS213402) no longer takes transit from AG Telekom MMC. (AS57293), confirmed over 2 runs
+2026-12-10	link_removed	Azertelecom LLC (AS196925) no longer takes transit from GlobalConnect AB (AS6797), confirmed over 2 runs
+2026-12-10	link_removed	Delta Telecom Ltd (AS29049) no longer takes transit from GlobalConnect AB (AS6797), confirmed over 2 runs
+2026-12-10	link_removed	Aztelekom LLC (AS34170) no longer takes transit from GlobalConnect AB (AS6797), confirmed over 2 runs
+2026-12-10	asn_up	LLC CLICKUSTA (AS217951) started announcing routes

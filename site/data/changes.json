@@ -1,12 +1,254 @@
 {
- "built": "2026-12-09 12:53 UTC",
+ "built": "2026-12-10 15:28 UTC",
  "window_days": 30,
  "last_run": {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "since": "2026-12-09",
-  "items": []
+  "items": [
+   {
+    "kind": "link_added",
+    "src": "AS196925",
+    "dst": "AS205547",
+    "text": "Flexnet LLC (AS205547) now takes transit from Azertelecom LLC (AS196925), confirmed over 2 runs"
+   },
+   {
+    "kind": "link_added",
+    "src": "AS29691",
+    "dst": "AS29049",
+    "text": "Delta Telecom Ltd (AS29049) now takes transit from Nine Internet Solutions AG (AS29691), confirmed over 2 runs"
+   },
+   {
+    "kind": "link_added",
+    "src": "AS37468",
+    "dst": "AS29049",
+    "text": "Delta Telecom Ltd (AS29049) now takes transit from Angola Cables (AS37468), confirmed over 2 runs"
+   },
+   {
+    "kind": "link_added",
+    "src": "AS48362",
+    "dst": "AS29049",
+    "text": "Delta Telecom Ltd (AS29049) now takes transit from Stadtwerke Feldkirch (AS48362), confirmed over 2 runs"
+   },
+   {
+    "kind": "link_added",
+    "src": "AS49434",
+    "dst": "AS29049",
+    "text": "Delta Telecom Ltd (AS29049) now takes transit from FBW NETWORKS SAS (AS49434), confirmed over 2 runs"
+   },
+   {
+    "kind": "link_added",
+    "src": "AS6057",
+    "dst": "AS29049",
+    "text": "Delta Telecom Ltd (AS29049) now takes transit from Administracion Nacional de Telecomunicaciones (AS6057), confirmed over 2 runs"
+   },
+   {
+    "kind": "link_added",
+    "src": "AS8758",
+    "dst": "AS29049",
+    "text": "Delta Telecom Ltd (AS29049) now takes transit from Iway AG (AS8758), confirmed over 2 runs"
+   },
+   {
+    "kind": "link_removed",
+    "src": "AS17557",
+    "dst": "AS29049",
+    "text": "Delta Telecom Ltd (AS29049) no longer takes transit from Pakistan Telecommuication company limited (AS17557), confirmed over 2 runs"
+   },
+   {
+    "kind": "link_removed",
+    "src": "AS198949",
+    "dst": "AS206977",
+    "text": "STATE SERVICE OF SPECIAL COMMUNICATION AND INFORMATION SECURITY OF THE REPUBLIC OF AZERBAIJAN (AS206977) no longer takes transit from Radware Ltd (AS198949), confirmed over 2 runs"
+   },
+   {
+    "kind": "link_removed",
+    "src": "AS200154",
+    "dst": "AS205547",
+    "text": "Flexnet LLC (AS205547) no longer takes transit from IZONE LLC (AS200154), confirmed over 2 runs"
+   },
+   {
+    "kind": "link_removed",
+    "src": "AS203971",
+    "dst": "AS214990",
+    "text": "GO LINE LLC (AS214990) no longer takes transit from AzFiberNet LLC (AS203971), confirmed over 2 runs"
+   },
+   {
+    "kind": "link_removed",
+    "src": "AS205941",
+    "dst": "AS215017",
+    "text": "EMIRASLAN EMIRASLANOV (AS215017) no longer takes transit from Lungu Stefan Gabriel (AS205941), confirmed over 2 runs"
+   },
+   {
+    "kind": "link_removed",
+    "src": "AS211995",
+    "dst": "AS41997",
+    "text": "Connect CJSC (AS41997) no longer takes transit from A2Z Technologies CJSC (AS211995), confirmed over 2 runs"
+   },
+   {
+    "kind": "link_removed",
+    "src": "AS29049",
+    "dst": "AS48551",
+    "text": "Sindad Network Technology PJSC (AS48551) no longer takes transit from Delta Telecom Ltd (AS29049), confirmed over 2 runs"
+   },
+   {
+    "kind": "link_removed",
+    "src": "AS29049",
+    "dst": "AS51346",
+    "text": "Opened Joint Stock Company Tojiktelecom (AS51346) no longer takes transit from Delta Telecom Ltd (AS29049), confirmed over 2 runs"
+   },
+   {
+    "kind": "link_removed",
+    "src": "AS29049",
+    "dst": "AS55330",
+    "text": "Government Communications Network (AS55330) no longer takes transit from Delta Telecom Ltd (AS29049), confirmed over 2 runs"
+   },
+   {
+    "kind": "link_removed",
+    "src": "AS39686",
+    "dst": "AS29049",
+    "text": "Delta Telecom Ltd (AS29049) no longer takes transit from Eurofiber Nederland BV (AS39686), confirmed over 2 runs"
+   },
+   {
+    "kind": "link_removed",
+    "src": "AS57293",
+    "dst": "AS213402",
+    "text": "Rahat Telecom LLC (AS213402) no longer takes transit from AG Telekom MMC. (AS57293), confirmed over 2 runs"
+   },
+   {
+    "kind": "link_removed",
+    "src": "AS6797",
+    "dst": "AS196925",
+    "text": "Azertelecom LLC (AS196925) no longer takes transit from GlobalConnect AB (AS6797), confirmed over 2 runs"
+   },
+   {
+    "kind": "link_removed",
+    "src": "AS6797",
+    "dst": "AS29049",
+    "text": "Delta Telecom Ltd (AS29049) no longer takes transit from GlobalConnect AB (AS6797), confirmed over 2 runs"
+   },
+   {
+    "kind": "link_removed",
+    "src": "AS6797",
+    "dst": "AS34170",
+    "text": "Aztelekom LLC (AS34170) no longer takes transit from GlobalConnect AB (AS6797), confirmed over 2 runs"
+   },
+   {
+    "kind": "asn_up",
+    "src": "AS217951",
+    "text": "LLC CLICKUSTA (AS217951) started announcing routes"
+   }
+  ]
  },
  "recent": [
+  {
+   "date": "2026-12-10",
+   "kind": "asn_up",
+   "text": "LLC CLICKUSTA (AS217951) started announcing routes"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "link_removed",
+   "text": "Aztelekom LLC (AS34170) no longer takes transit from GlobalConnect AB (AS6797), confirmed over 2 runs"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "link_removed",
+   "text": "Delta Telecom Ltd (AS29049) no longer takes transit from GlobalConnect AB (AS6797), confirmed over 2 runs"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "link_removed",
+   "text": "Azertelecom LLC (AS196925) no longer takes transit from GlobalConnect AB (AS6797), confirmed over 2 runs"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "link_removed",
+   "text": "Rahat Telecom LLC (AS213402) no longer takes transit from AG Telekom MMC. (AS57293), confirmed over 2 runs"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "link_removed",
+   "text": "Delta Telecom Ltd (AS29049) no longer takes transit from Eurofiber Nederland BV (AS39686), confirmed over 2 runs"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "link_removed",
+   "text": "Government Communications Network (AS55330) no longer takes transit from Delta Telecom Ltd (AS29049), confirmed over 2 runs"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "link_removed",
+   "text": "Opened Joint Stock Company Tojiktelecom (AS51346) no longer takes transit from Delta Telecom Ltd (AS29049), confirmed over 2 runs"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "link_removed",
+   "text": "Sindad Network Technology PJSC (AS48551) no longer takes transit from Delta Telecom Ltd (AS29049), confirmed over 2 runs"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "link_removed",
+   "text": "Connect CJSC (AS41997) no longer takes transit from A2Z Technologies CJSC (AS211995), confirmed over 2 runs"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "link_removed",
+   "text": "EMIRASLAN EMIRASLANOV (AS215017) no longer takes transit from Lungu Stefan Gabriel (AS205941), confirmed over 2 runs"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "link_removed",
+   "text": "GO LINE LLC (AS214990) no longer takes transit from AzFiberNet LLC (AS203971), confirmed over 2 runs"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "link_removed",
+   "text": "Flexnet LLC (AS205547) no longer takes transit from IZONE LLC (AS200154), confirmed over 2 runs"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "link_removed",
+   "text": "STATE SERVICE OF SPECIAL COMMUNICATION AND INFORMATION SECURITY OF THE REPUBLIC OF AZERBAIJAN (AS206977) no longer takes transit from Radware Ltd (AS198949), confirmed over 2 runs"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "link_removed",
+   "text": "Delta Telecom Ltd (AS29049) no longer takes transit from Pakistan Telecommuication company limited (AS17557), confirmed over 2 runs"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "link_added",
+   "text": "Delta Telecom Ltd (AS29049) now takes transit from Iway AG (AS8758), confirmed over 2 runs"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "link_added",
+   "text": "Delta Telecom Ltd (AS29049) now takes transit from Administracion Nacional de Telecomunicaciones (AS6057), confirmed over 2 runs"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "link_added",
+   "text": "Delta Telecom Ltd (AS29049) now takes transit from FBW NETWORKS SAS (AS49434), confirmed over 2 runs"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "link_added",
+   "text": "Delta Telecom Ltd (AS29049) now takes transit from Stadtwerke Feldkirch (AS48362), confirmed over 2 runs"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "link_added",
+   "text": "Delta Telecom Ltd (AS29049) now takes transit from Angola Cables (AS37468), confirmed over 2 runs"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "link_added",
+   "text": "Delta Telecom Ltd (AS29049) now takes transit from Nine Internet Solutions AG (AS29691), confirmed over 2 runs"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "link_added",
+   "text": "Flexnet LLC (AS205547) now takes transit from Azertelecom LLC (AS196925), confirmed over 2 runs"
+  },
   {
    "date": "2026-12-09",
    "kind": "link_removed",
@@ -526,41 +768,6 @@
    "date": "2026-11-10",
    "kind": "link_added",
    "text": "Nariman Mammadov (AS218346) now takes transit from Bobeica Mihaita David (AS218995), confirmed over 2 runs"
-  },
-  {
-   "date": "2026-11-09",
-   "kind": "asn_up",
-   "text": "LTD Sky Net (AS199045) started announcing routes"
-  },
-  {
-   "date": "2026-11-09",
-   "kind": "asn_down",
-   "text": "LTD Sky Net (AS199045) stopped announcing routes"
-  },
-  {
-   "date": "2026-11-09",
-   "kind": "link_added",
-   "text": "Telecom Armenia OJSC (AS12297) now takes transit from Exascale Ltd (AS61049), confirmed over 2 runs"
-  },
-  {
-   "date": "2026-11-09",
-   "kind": "link_added",
-   "text": "\"Internet Society\" Public Organisation (AS51090) now takes transit from RETN AM Limited Liability Company (AS51327), confirmed over 2 runs"
-  },
-  {
-   "date": "2026-11-09",
-   "kind": "link_added",
-   "text": "GNC-Alfa CJSC (AS49800) now takes transit from BioNet LLC (AS42991), confirmed over 2 runs"
-  },
-  {
-   "date": "2026-11-09",
-   "kind": "link_added",
-   "text": "Azertelecom LLC (AS196925) now takes transit from Core-Backbone GmbH (AS33891), confirmed over 2 runs"
-  },
-  {
-   "date": "2026-11-09",
-   "kind": "link_added",
-   "text": "Telecom Armenia OJSC (AS12297) now takes transit from BIT BV (AS12859), confirmed over 2 runs"
   }
  ]
 }
