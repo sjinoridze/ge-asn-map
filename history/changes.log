@@ -970,3 +970,10 @@
 2026-12-10	link_removed	Delta Telecom Ltd (AS29049) no longer takes transit from GlobalConnect AB (AS6797), confirmed over 2 runs
 2026-12-10	link_removed	Aztelekom LLC (AS34170) no longer takes transit from GlobalConnect AB (AS6797), confirmed over 2 runs
 2026-12-10	asn_up	LLC CLICKUSTA (AS217951) started announcing routes
+2026-12-11	link_added	Telecom Armenia OJSC (AS12297) now takes transit from CETIN Ltd. Belgrade (AS15958), confirmed over 2 runs
+2026-12-11	link_added	VIGEN PETROSYAN trading as "SAMVELI" (AS215416) now takes transit from Arpinet LLC (AS201986), confirmed over 2 runs
+2026-12-11	link_added	Ucom CJSC (AS8932) now takes transit from Fiber Telecom S.p.A. (AS41327), confirmed over 2 runs
+2026-12-11	link_added	nuxt.cloud hosting provider (AS216127) now takes transit from NETSHIELD LTD (AS49418), confirmed over 2 runs
+2026-12-11	link_added	Information Systems Authority State Body (AS217965) now takes transit from GNC-Alfa CJSC (AS49800), confirmed over 2 runs
+2026-12-11	link_added	Telecom Armenia OJSC (AS12297) now takes transit from Exascale Ltd (AS61049), confirmed over 2 runs
+2026-12-11	link_added	Telecom Armenia OJSC (AS12297) now takes transit from JSC Kazakhtelecom (AS9198), confirmed over 2 runs
