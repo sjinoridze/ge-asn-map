@@ -1,19 +1,57 @@
 {
- "built": "2026-12-12 15:42 UTC",
+ "built": "2026-12-13 14:33 UTC",
  "window_days": 30,
  "last_run": {
-  "date": "2026-12-12",
-  "since": "2026-12-11",
+  "date": "2026-12-13",
+  "since": "2026-12-12",
   "items": [
    {
     "kind": "link_added",
-    "src": "AS213520",
-    "dst": "AS218277",
-    "text": "Jannik Schroeder (AS218277) now takes transit from Senko Digital LLC (AS213520), confirmed over 2 runs"
+    "src": "AS34019",
+    "dst": "AS29049",
+    "text": "Delta Telecom Ltd (AS29049) now takes transit from Hivane Association (AS34019), confirmed over 2 runs"
+   },
+   {
+    "kind": "link_added",
+    "src": "AS34170",
+    "dst": "AS209360",
+    "text": "Bulud Telecom LLC (AS209360) now takes transit from Aztelekom LLC (AS34170), confirmed over 2 runs"
+   },
+   {
+    "kind": "link_added",
+    "src": "AS60068",
+    "dst": "AS217951",
+    "text": "LLC CLICKUSTA (AS217951) now takes transit from Datacamp Limited (AS60068), confirmed over 2 runs"
+   },
+   {
+    "kind": "link_added",
+    "src": "AS835",
+    "dst": "AS215017",
+    "text": "EMIRASLAN EMIRASLANOV (AS215017) now takes transit from GoCodeIT Inc (AS835), confirmed over 2 runs"
    }
   ]
  },
  "recent": [
+  {
+   "date": "2026-12-13",
+   "kind": "link_added",
+   "text": "EMIRASLAN EMIRASLANOV (AS215017) now takes transit from GoCodeIT Inc (AS835), confirmed over 2 runs"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "link_added",
+   "text": "LLC CLICKUSTA (AS217951) now takes transit from Datacamp Limited (AS60068), confirmed over 2 runs"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "link_added",
+   "text": "Bulud Telecom LLC (AS209360) now takes transit from Aztelekom LLC (AS34170), confirmed over 2 runs"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "link_added",
+   "text": "Delta Telecom Ltd (AS29049) now takes transit from Hivane Association (AS34019), confirmed over 2 runs"
+  },
   {
    "date": "2026-12-12",
    "kind": "link_added",
@@ -603,11 +641,6 @@
    "date": "2026-11-14",
    "kind": "link_added",
    "text": "Adobe Systems Software Ireland Ltd (AS44786) now takes transit from Viva Armenia CJSC (AS43733), confirmed over 2 runs"
-  },
-  {
-   "date": "2026-11-12",
-   "kind": "link_added",
-   "text": "Aleksey Gritsenko (AS218392) now takes transit from STENCLOUD LLC (AS197666), confirmed over 2 runs"
   }
  ]
 }
