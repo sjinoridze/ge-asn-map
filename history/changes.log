@@ -982,3 +982,26 @@
 2026-12-13	link_added	Bulud Telecom LLC (AS209360) now takes transit from Aztelekom LLC (AS34170), confirmed over 2 runs
 2026-12-13	link_added	LLC CLICKUSTA (AS217951) now takes transit from Datacamp Limited (AS60068), confirmed over 2 runs
 2026-12-13	link_added	EMIRASLAN EMIRASLANOV (AS215017) now takes transit from GoCodeIT Inc (AS835), confirmed over 2 runs
+2026-12-14	link_added	Information Systems Authority State Body (AS217965) now takes transit from Viva Armenia CJSC (AS43733), confirmed over 2 runs
+2026-12-14	link_added	Ucom CJSC (AS8932) now takes transit from FBW NETWORKS SAS (AS49434), confirmed over 2 runs
+2026-12-14	link_added	TINS LLC (AS207980) now takes transit from GNC-Alfa CJSC (AS49800), confirmed over 2 runs
+2026-12-14	link_removed	Earth Wide Service Limited (AS218700) no longer takes transit from Lagom Products LLC (AS199180), confirmed over 2 runs
+2026-12-14	link_removed	Mushegh Baghdasaryan (AS201219) no longer takes transit from Narek Tadevosyan (AS211944), confirmed over 2 runs
+2026-12-14	link_removed	AMWEB LLC (AS199673) no longer takes transit from Proitlab LLC (AS216058), confirmed over 2 runs
+2026-12-14	link_removed	Viva Armenia CJSC (AS200205) no longer takes transit from Viva Armenia CJSC (AS33852), confirmed over 2 runs
+2026-12-14	link_removed	ConnectTTo World Inc trading as Hi-Tech Gateway LLC Armenia branch (AS43845) no longer takes transit from Viva Armenia CJSC (AS33852), confirmed over 2 runs
+2026-12-14	link_removed	Adobe Systems Software Ireland Ltd (AS44786) no longer takes transit from Viva Armenia CJSC (AS33852), confirmed over 2 runs
+2026-12-14	link_removed	Viva Armenia CJSC (AS43733) no longer takes transit from Hivane Association (AS34019), confirmed over 2 runs
+2026-12-14	link_removed	GNC-Alfa CJSC (AS49800) no longer takes transit from Eurofiber Nederland BV (AS39686), confirmed over 2 runs
+2026-12-14	link_removed	Ucom CJSC (AS8932) no longer takes transit from Eurofiber Nederland BV (AS39686), confirmed over 2 runs
+2026-12-14	link_removed	VXSOFT LLC (AS207400) no longer takes transit from BioNet LLC (AS42991), confirmed over 2 runs
+2026-12-14	link_removed	Meganet HD LLC (AS212898) no longer takes transit from Viva Armenia CJSC (AS43733), confirmed over 2 runs
+2026-12-14	link_removed	GNC-Alfa CJSC (AS49800) no longer takes transit from Viva Armenia CJSC (AS43733), confirmed over 2 runs
+2026-12-14	link_removed	"Homenet" LLC (AS204267) no longer takes transit from GNC-Alfa CJSC (AS49800), confirmed over 2 runs
+2026-12-14	link_removed	ARARATBANK OJSC (AS50496) no longer takes transit from GNC-Alfa CJSC (AS49800), confirmed over 2 runs
+2026-12-14	link_removed	Viva Armenia CJSC (AS43733) no longer takes transit from LWLcom GmbH (AS50629), confirmed over 2 runs
+2026-12-14	link_removed	Ucom CJSC (AS8932) no longer takes transit from Inter.link GmbH (AS5405), confirmed over 2 runs
+2026-12-14	link_removed	Telecom Armenia OJSC (AS12297) no longer takes transit from GlobalConnect AB (AS6797), confirmed over 2 runs
+2026-12-14	link_removed	GNC-Alfa CJSC (AS49800) no longer takes transit from GlobalConnect AB (AS6797), confirmed over 2 runs
+2026-12-14	link_removed	YOURnet LLC (AS201363) no longer takes transit from Ucom CJSC (AS8932), confirmed over 2 runs
+2026-12-14	asn_up	VALI GROUP LLC (AS219322) started announcing routes
