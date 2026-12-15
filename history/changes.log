@@ -1005,3 +1005,4 @@
 2026-12-14	link_removed	GNC-Alfa CJSC (AS49800) no longer takes transit from GlobalConnect AB (AS6797), confirmed over 2 runs
 2026-12-14	link_removed	YOURnet LLC (AS201363) no longer takes transit from Ucom CJSC (AS8932), confirmed over 2 runs
 2026-12-14	asn_up	VALI GROUP LLC (AS219322) started announcing routes
+2026-12-15	link_added	Otto Tatyana Anatolyevna (AS217835) now takes transit from MHost LLC (AS200823), confirmed over 2 runs

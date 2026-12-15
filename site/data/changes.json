@@ -1,150 +1,24 @@
 {
- "built": "2026-12-14 15:46 UTC",
+ "built": "2026-12-15 20:27 UTC",
  "window_days": 30,
  "last_run": {
-  "date": "2026-12-14",
-  "since": "2026-12-13",
+  "date": "2026-12-15",
+  "since": "2026-12-14",
   "items": [
    {
     "kind": "link_added",
-    "src": "AS43733",
-    "dst": "AS217965",
-    "text": "Information Systems Authority State Body (AS217965) now takes transit from Viva Armenia CJSC (AS43733), confirmed over 2 runs"
-   },
-   {
-    "kind": "link_added",
-    "src": "AS49434",
-    "dst": "AS8932",
-    "text": "Ucom CJSC (AS8932) now takes transit from FBW NETWORKS SAS (AS49434), confirmed over 2 runs"
-   },
-   {
-    "kind": "link_added",
-    "src": "AS49800",
-    "dst": "AS207980",
-    "text": "TINS LLC (AS207980) now takes transit from GNC-Alfa CJSC (AS49800), confirmed over 2 runs"
-   },
-   {
-    "kind": "link_removed",
-    "src": "AS199180",
-    "dst": "AS218700",
-    "text": "Earth Wide Service Limited (AS218700) no longer takes transit from Lagom Products LLC (AS199180), confirmed over 2 runs"
-   },
-   {
-    "kind": "link_removed",
-    "src": "AS211944",
-    "dst": "AS201219",
-    "text": "Mushegh Baghdasaryan (AS201219) no longer takes transit from Narek Tadevosyan (AS211944), confirmed over 2 runs"
-   },
-   {
-    "kind": "link_removed",
-    "src": "AS216058",
-    "dst": "AS199673",
-    "text": "AMWEB LLC (AS199673) no longer takes transit from Proitlab LLC (AS216058), confirmed over 2 runs"
-   },
-   {
-    "kind": "link_removed",
-    "src": "AS33852",
-    "dst": "AS200205",
-    "text": "Viva Armenia CJSC (AS200205) no longer takes transit from Viva Armenia CJSC (AS33852), confirmed over 2 runs"
-   },
-   {
-    "kind": "link_removed",
-    "src": "AS33852",
-    "dst": "AS43845",
-    "text": "ConnectTTo World Inc trading as Hi-Tech Gateway LLC Armenia branch (AS43845) no longer takes transit from Viva Armenia CJSC (AS33852), confirmed over 2 runs"
-   },
-   {
-    "kind": "link_removed",
-    "src": "AS33852",
-    "dst": "AS44786",
-    "text": "Adobe Systems Software Ireland Ltd (AS44786) no longer takes transit from Viva Armenia CJSC (AS33852), confirmed over 2 runs"
-   },
-   {
-    "kind": "link_removed",
-    "src": "AS34019",
-    "dst": "AS43733",
-    "text": "Viva Armenia CJSC (AS43733) no longer takes transit from Hivane Association (AS34019), confirmed over 2 runs"
-   },
-   {
-    "kind": "link_removed",
-    "src": "AS39686",
-    "dst": "AS49800",
-    "text": "GNC-Alfa CJSC (AS49800) no longer takes transit from Eurofiber Nederland BV (AS39686), confirmed over 2 runs"
-   },
-   {
-    "kind": "link_removed",
-    "src": "AS39686",
-    "dst": "AS8932",
-    "text": "Ucom CJSC (AS8932) no longer takes transit from Eurofiber Nederland BV (AS39686), confirmed over 2 runs"
-   },
-   {
-    "kind": "link_removed",
-    "src": "AS42991",
-    "dst": "AS207400",
-    "text": "VXSOFT LLC (AS207400) no longer takes transit from BioNet LLC (AS42991), confirmed over 2 runs"
-   },
-   {
-    "kind": "link_removed",
-    "src": "AS43733",
-    "dst": "AS212898",
-    "text": "Meganet HD LLC (AS212898) no longer takes transit from Viva Armenia CJSC (AS43733), confirmed over 2 runs"
-   },
-   {
-    "kind": "link_removed",
-    "src": "AS43733",
-    "dst": "AS49800",
-    "text": "GNC-Alfa CJSC (AS49800) no longer takes transit from Viva Armenia CJSC (AS43733), confirmed over 2 runs"
-   },
-   {
-    "kind": "link_removed",
-    "src": "AS49800",
-    "dst": "AS204267",
-    "text": "\"Homenet\" LLC (AS204267) no longer takes transit from GNC-Alfa CJSC (AS49800), confirmed over 2 runs"
-   },
-   {
-    "kind": "link_removed",
-    "src": "AS49800",
-    "dst": "AS50496",
-    "text": "ARARATBANK OJSC (AS50496) no longer takes transit from GNC-Alfa CJSC (AS49800), confirmed over 2 runs"
-   },
-   {
-    "kind": "link_removed",
-    "src": "AS50629",
-    "dst": "AS43733",
-    "text": "Viva Armenia CJSC (AS43733) no longer takes transit from LWLcom GmbH (AS50629), confirmed over 2 runs"
-   },
-   {
-    "kind": "link_removed",
-    "src": "AS5405",
-    "dst": "AS8932",
-    "text": "Ucom CJSC (AS8932) no longer takes transit from Inter.link GmbH (AS5405), confirmed over 2 runs"
-   },
-   {
-    "kind": "link_removed",
-    "src": "AS6797",
-    "dst": "AS12297",
-    "text": "Telecom Armenia OJSC (AS12297) no longer takes transit from GlobalConnect AB (AS6797), confirmed over 2 runs"
-   },
-   {
-    "kind": "link_removed",
-    "src": "AS6797",
-    "dst": "AS49800",
-    "text": "GNC-Alfa CJSC (AS49800) no longer takes transit from GlobalConnect AB (AS6797), confirmed over 2 runs"
-   },
-   {
-    "kind": "link_removed",
-    "src": "AS8932",
-    "dst": "AS201363",
-    "text": "YOURnet LLC (AS201363) no longer takes transit from Ucom CJSC (AS8932), confirmed over 2 runs"
-   },
-   {
-    "kind": "asn_up",
-    "src": "AS219322",
-    "text": "VALI GROUP LLC (AS219322) started announcing routes"
+    "src": "AS200823",
+    "dst": "AS217835",
+    "text": "Otto Tatyana Anatolyevna (AS217835) now takes transit from MHost LLC (AS200823), confirmed over 2 runs"
    }
   ]
  },
  "recent": [
+  {
+   "date": "2026-12-15",
+   "kind": "link_added",
+   "text": "Otto Tatyana Anatolyevna (AS217835) now takes transit from MHost LLC (AS200823), confirmed over 2 runs"
+  },
   {
    "date": "2026-12-14",
    "kind": "asn_up",
@@ -834,41 +708,6 @@
    "date": "2026-11-15",
    "kind": "link_added",
    "text": "Gonet LLC Tbilisi, Georgia (AS215348) now takes transit from PC MAX LLC (AS214176), confirmed over 2 runs"
-  },
-  {
-   "date": "2026-11-14",
-   "kind": "asn_new",
-   "text": "New ASN in the list: NUMLOCK LLC (AS218099)"
-  },
-  {
-   "date": "2026-11-14",
-   "kind": "link_removed",
-   "text": "Telecom Armenia OJSC (AS12297) no longer takes transit from Exascale Ltd (AS61049), confirmed over 2 runs"
-  },
-  {
-   "date": "2026-11-14",
-   "kind": "link_removed",
-   "text": "Ucom CJSC (AS8932) no longer takes transit from Inter.link GmbH (AS5405), confirmed over 2 runs"
-  },
-  {
-   "date": "2026-11-14",
-   "kind": "link_removed",
-   "text": "Telecom Armenia OJSC (AS12297) no longer takes transit from Nessus GmbH (AS47692), confirmed over 2 runs"
-  },
-  {
-   "date": "2026-11-14",
-   "kind": "link_removed",
-   "text": "Telecom Armenia OJSC (AS12297) no longer takes transit from CETIN Ltd. Belgrade (AS15958), confirmed over 2 runs"
-  },
-  {
-   "date": "2026-11-14",
-   "kind": "link_removed",
-   "text": "Telecom Armenia OJSC (AS12297) no longer takes transit from BIT BV (AS12859), confirmed over 2 runs"
-  },
-  {
-   "date": "2026-11-14",
-   "kind": "link_added",
-   "text": "Adobe Systems Software Ireland Ltd (AS44786) now takes transit from Viva Armenia CJSC (AS43733), confirmed over 2 runs"
   }
  ]
 }
