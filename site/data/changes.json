@@ -1,19 +1,24 @@
 {
- "built": "2026-12-15 20:27 UTC",
+ "built": "2026-12-16 12:30 UTC",
  "window_days": 30,
  "last_run": {
-  "date": "2026-12-15",
-  "since": "2026-12-14",
+  "date": "2026-12-16",
+  "since": "2026-12-15",
   "items": [
    {
-    "kind": "link_added",
-    "src": "AS200823",
-    "dst": "AS217835",
-    "text": "Otto Tatyana Anatolyevna (AS217835) now takes transit from MHost LLC (AS200823), confirmed over 2 runs"
+    "kind": "link_removed",
+    "src": "AS37468",
+    "dst": "AS29049",
+    "text": "Delta Telecom Ltd (AS29049) no longer takes transit from Angola Cables (AS37468), confirmed over 2 runs"
    }
   ]
  },
  "recent": [
+  {
+   "date": "2026-12-16",
+   "kind": "link_removed",
+   "text": "Delta Telecom Ltd (AS29049) no longer takes transit from Angola Cables (AS37468), confirmed over 2 runs"
+  },
   {
    "date": "2026-12-15",
    "kind": "link_added",
@@ -703,11 +708,6 @@
    "date": "2026-11-16",
    "kind": "link_added",
    "text": "Azertelecom LLC (AS196925) now takes transit from Stadtwerke Feldkirch (AS48362), confirmed over 2 runs"
-  },
-  {
-   "date": "2026-11-15",
-   "kind": "link_added",
-   "text": "Gonet LLC Tbilisi, Georgia (AS215348) now takes transit from PC MAX LLC (AS214176), confirmed over 2 runs"
   }
  ]
 }
