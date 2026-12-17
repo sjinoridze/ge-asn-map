@@ -1007,3 +1007,6 @@
 2026-12-14	asn_up	VALI GROUP LLC (AS219322) started announcing routes
 2026-12-15	link_added	Otto Tatyana Anatolyevna (AS217835) now takes transit from MHost LLC (AS200823), confirmed over 2 runs
 2026-12-16	link_removed	Delta Telecom Ltd (AS29049) no longer takes transit from Angola Cables (AS37468), confirmed over 2 runs
+2026-12-17	link_added	Melbikomas UAB (AS49287) now takes transit from LIR LLC (AS16190), confirmed over 2 runs
+2026-12-17	link_added	VALI GROUP LLC (AS219322) now takes transit from GNC-Alfa CJSC (AS49800), confirmed over 2 runs
+2026-12-17	asn_down	Arpinet LLC (AS34083) stopped announcing routes
