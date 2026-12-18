@@ -1,30 +1,24 @@
 {
- "built": "2026-12-17 07:24 UTC",
+ "built": "2026-12-18 06:42 UTC",
  "window_days": 30,
  "last_run": {
-  "date": "2026-12-17",
-  "since": "2026-12-16",
+  "date": "2026-12-18",
+  "since": "2026-12-17",
   "items": [
    {
     "kind": "link_added",
-    "src": "AS16190",
-    "dst": "AS49287",
-    "text": "Melbikomas UAB (AS49287) now takes transit from LIR LLC (AS16190), confirmed over 2 runs"
-   },
-   {
-    "kind": "link_added",
-    "src": "AS49800",
-    "dst": "AS219322",
-    "text": "VALI GROUP LLC (AS219322) now takes transit from GNC-Alfa CJSC (AS49800), confirmed over 2 runs"
-   },
-   {
-    "kind": "asn_down",
-    "src": "AS34083",
-    "text": "Arpinet LLC (AS34083) stopped announcing routes"
+    "src": "AS51248",
+    "dst": "AS21276",
+    "text": "Expert Solutions Georgia LLC (AS21276) now takes transit from Host-Telecom.com s.r.o. (AS51248), confirmed over 2 runs"
    }
   ]
  },
  "recent": [
+  {
+   "date": "2026-12-18",
+   "kind": "link_added",
+   "text": "Expert Solutions Georgia LLC (AS21276) now takes transit from Host-Telecom.com s.r.o. (AS51248), confirmed over 2 runs"
+  },
   {
    "date": "2026-12-17",
    "kind": "asn_down",
@@ -694,31 +688,6 @@
    "date": "2026-11-18",
    "kind": "link_added",
    "text": "Marketing Laboratory LLC (AS218712) now takes transit from MHost LLC (AS200823), confirmed over 2 runs"
-  },
-  {
-   "date": "2026-11-17",
-   "kind": "link_removed",
-   "text": "Telecom Armenia OJSC (AS12297) no longer takes transit from Zayo Infrastructure France SA (AS8218), confirmed over 2 runs"
-  },
-  {
-   "date": "2026-11-17",
-   "kind": "link_added",
-   "text": "Telecom Armenia OJSC (AS12297) now takes transit from EDGEUNO S.A.S (AS7195), confirmed over 2 runs"
-  },
-  {
-   "date": "2026-11-17",
-   "kind": "link_added",
-   "text": "ConnectTTo World Inc trading as Hi-Tech Gateway LLC Armenia branch (AS43845) now takes transit from Viva Armenia CJSC (AS43733), confirmed over 2 runs"
-  },
-  {
-   "date": "2026-11-17",
-   "kind": "link_added",
-   "text": "Migtelecom LLC (AS198441) now takes transit from Viva Armenia CJSC (AS43733), confirmed over 2 runs"
-  },
-  {
-   "date": "2026-11-17",
-   "kind": "link_added",
-   "text": "Viva Armenia CJSC (AS43733) now takes transit from Hivane Association (AS34019), confirmed over 2 runs"
   }
  ]
 }
