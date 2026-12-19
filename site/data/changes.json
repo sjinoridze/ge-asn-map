@@ -1,19 +1,145 @@
 {
- "built": "2026-12-18 06:42 UTC",
+ "built": "2026-12-19 06:20 UTC",
  "window_days": 30,
  "last_run": {
-  "date": "2026-12-18",
-  "since": "2026-12-17",
+  "date": "2026-12-19",
+  "since": "2026-12-18",
   "items": [
    {
     "kind": "link_added",
-    "src": "AS51248",
-    "dst": "AS21276",
-    "text": "Expert Solutions Georgia LLC (AS21276) now takes transit from Host-Telecom.com s.r.o. (AS51248), confirmed over 2 runs"
+    "src": "AS15958",
+    "dst": "AS29049",
+    "text": "Delta Telecom Ltd (AS29049) now takes transit from CETIN Ltd. Belgrade (AS15958), confirmed over 2 runs"
+   },
+   {
+    "kind": "link_added",
+    "src": "AS22356",
+    "dst": "AS196925",
+    "text": "Azertelecom LLC (AS196925) now takes transit from Durand do Brasil Ltda (AS22356), confirmed over 2 runs"
+   },
+   {
+    "kind": "link_added",
+    "src": "AS24482",
+    "dst": "AS29049",
+    "text": "Delta Telecom Ltd (AS29049) now takes transit from SG.GS (AS24482), confirmed over 2 runs"
+   },
+   {
+    "kind": "link_added",
+    "src": "AS35625",
+    "dst": "AS29049",
+    "text": "Delta Telecom Ltd (AS29049) now takes transit from Eurofiber France SAS (AS35625), confirmed over 2 runs"
+   },
+   {
+    "kind": "link_added",
+    "src": "AS44324",
+    "dst": "AS219310",
+    "text": "EMIRASLAN EMIRASLANOV (AS219310) now takes transit from MoeDove LLC (AS44324), confirmed over 2 runs"
+   },
+   {
+    "kind": "link_added",
+    "src": "AS56655",
+    "dst": "AS29049",
+    "text": "Delta Telecom Ltd (AS29049) now takes transit from Gigahost AS (AS56655), confirmed over 2 runs"
+   },
+   {
+    "kind": "link_added",
+    "src": "AS61049",
+    "dst": "AS29049",
+    "text": "Delta Telecom Ltd (AS29049) now takes transit from Exascale Ltd (AS61049), confirmed over 2 runs"
+   },
+   {
+    "kind": "link_added",
+    "src": "AS8218",
+    "dst": "AS29049",
+    "text": "Delta Telecom Ltd (AS29049) now takes transit from Zayo Infrastructure France SA (AS8218), confirmed over 2 runs"
+   },
+   {
+    "kind": "link_added",
+    "src": "AS9198",
+    "dst": "AS29049",
+    "text": "Delta Telecom Ltd (AS29049) now takes transit from JSC Kazakhtelecom (AS9198), confirmed over 2 runs"
+   },
+   {
+    "kind": "link_removed",
+    "src": "AS215017",
+    "dst": "AS214946",
+    "text": "EMIRASLAN EMIRASLANOV (AS214946) no longer takes transit from EMIRASLAN EMIRASLANOV (AS215017), confirmed over 2 runs"
+   },
+   {
+    "kind": "link_removed",
+    "src": "AS37468",
+    "dst": "AS196925",
+    "text": "Azertelecom LLC (AS196925) no longer takes transit from Angola Cables (AS37468), confirmed over 2 runs"
+   },
+   {
+    "kind": "link_removed",
+    "src": "AS47272",
+    "dst": "AS219310",
+    "text": "EMIRASLAN EMIRASLANOV (AS219310) no longer takes transit from HYEHOST LLC (AS47272), confirmed over 2 runs"
    }
   ]
  },
  "recent": [
+  {
+   "date": "2026-12-19",
+   "kind": "link_removed",
+   "text": "EMIRASLAN EMIRASLANOV (AS219310) no longer takes transit from HYEHOST LLC (AS47272), confirmed over 2 runs"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "link_removed",
+   "text": "Azertelecom LLC (AS196925) no longer takes transit from Angola Cables (AS37468), confirmed over 2 runs"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "link_removed",
+   "text": "EMIRASLAN EMIRASLANOV (AS214946) no longer takes transit from EMIRASLAN EMIRASLANOV (AS215017), confirmed over 2 runs"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "link_added",
+   "text": "Delta Telecom Ltd (AS29049) now takes transit from JSC Kazakhtelecom (AS9198), confirmed over 2 runs"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "link_added",
+   "text": "Delta Telecom Ltd (AS29049) now takes transit from Zayo Infrastructure France SA (AS8218), confirmed over 2 runs"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "link_added",
+   "text": "Delta Telecom Ltd (AS29049) now takes transit from Exascale Ltd (AS61049), confirmed over 2 runs"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "link_added",
+   "text": "Delta Telecom Ltd (AS29049) now takes transit from Gigahost AS (AS56655), confirmed over 2 runs"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "link_added",
+   "text": "EMIRASLAN EMIRASLANOV (AS219310) now takes transit from MoeDove LLC (AS44324), confirmed over 2 runs"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "link_added",
+   "text": "Delta Telecom Ltd (AS29049) now takes transit from Eurofiber France SAS (AS35625), confirmed over 2 runs"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "link_added",
+   "text": "Delta Telecom Ltd (AS29049) now takes transit from SG.GS (AS24482), confirmed over 2 runs"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "link_added",
+   "text": "Azertelecom LLC (AS196925) now takes transit from Durand do Brasil Ltda (AS22356), confirmed over 2 runs"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "link_added",
+   "text": "Delta Telecom Ltd (AS29049) now takes transit from CETIN Ltd. Belgrade (AS15958), confirmed over 2 runs"
+  },
   {
    "date": "2026-12-18",
    "kind": "link_added",
@@ -678,16 +804,6 @@
    "date": "2026-11-19",
    "kind": "link_added",
    "text": "Nariman Mammadov (AS218346) now takes transit from Furkan Kasap trading as Phoenix Sunucum Internet Hizmetleri (AS213958), confirmed over 2 runs"
-  },
-  {
-   "date": "2026-11-18",
-   "kind": "link_added",
-   "text": "STENCLOUD LLC (AS197666) now takes transit from Pronkin Timofei (AS202413), confirmed over 2 runs"
-  },
-  {
-   "date": "2026-11-18",
-   "kind": "link_added",
-   "text": "Marketing Laboratory LLC (AS218712) now takes transit from MHost LLC (AS200823), confirmed over 2 runs"
   }
  ]
 }

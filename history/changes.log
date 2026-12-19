@@ -1011,3 +1011,15 @@
 2026-12-17	link_added	VALI GROUP LLC (AS219322) now takes transit from GNC-Alfa CJSC (AS49800), confirmed over 2 runs
 2026-12-17	asn_down	Arpinet LLC (AS34083) stopped announcing routes
 2026-12-18	link_added	Expert Solutions Georgia LLC (AS21276) now takes transit from Host-Telecom.com s.r.o. (AS51248), confirmed over 2 runs
+2026-12-19	link_added	Delta Telecom Ltd (AS29049) now takes transit from CETIN Ltd. Belgrade (AS15958), confirmed over 2 runs
+2026-12-19	link_added	Azertelecom LLC (AS196925) now takes transit from Durand do Brasil Ltda (AS22356), confirmed over 2 runs
+2026-12-19	link_added	Delta Telecom Ltd (AS29049) now takes transit from SG.GS (AS24482), confirmed over 2 runs
+2026-12-19	link_added	Delta Telecom Ltd (AS29049) now takes transit from Eurofiber France SAS (AS35625), confirmed over 2 runs
+2026-12-19	link_added	EMIRASLAN EMIRASLANOV (AS219310) now takes transit from MoeDove LLC (AS44324), confirmed over 2 runs
+2026-12-19	link_added	Delta Telecom Ltd (AS29049) now takes transit from Gigahost AS (AS56655), confirmed over 2 runs
+2026-12-19	link_added	Delta Telecom Ltd (AS29049) now takes transit from Exascale Ltd (AS61049), confirmed over 2 runs
+2026-12-19	link_added	Delta Telecom Ltd (AS29049) now takes transit from Zayo Infrastructure France SA (AS8218), confirmed over 2 runs
+2026-12-19	link_added	Delta Telecom Ltd (AS29049) now takes transit from JSC Kazakhtelecom (AS9198), confirmed over 2 runs
+2026-12-19	link_removed	EMIRASLAN EMIRASLANOV (AS214946) no longer takes transit from EMIRASLAN EMIRASLANOV (AS215017), confirmed over 2 runs
+2026-12-19	link_removed	Azertelecom LLC (AS196925) no longer takes transit from Angola Cables (AS37468), confirmed over 2 runs
+2026-12-19	link_removed	EMIRASLAN EMIRASLANOV (AS219310) no longer takes transit from HYEHOST LLC (AS47272), confirmed over 2 runs
