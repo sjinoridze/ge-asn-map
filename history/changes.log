@@ -1023,3 +1023,15 @@
 2026-12-19	link_removed	EMIRASLAN EMIRASLANOV (AS214946) no longer takes transit from EMIRASLAN EMIRASLANOV (AS215017), confirmed over 2 runs
 2026-12-19	link_removed	Azertelecom LLC (AS196925) no longer takes transit from Angola Cables (AS37468), confirmed over 2 runs
 2026-12-19	link_removed	EMIRASLAN EMIRASLANOV (AS219310) no longer takes transit from HYEHOST LLC (AS47272), confirmed over 2 runs
+2026-12-20	link_added	MEDIA LIFE LLC (AS34492) now takes transit from Telecom Armenia OJSC (AS12297), confirmed over 2 runs
+2026-12-20	link_added	Telecom Armenia OJSC (AS12297) now takes transit from Durand do Brasil Ltda (AS22356), confirmed over 2 runs
+2026-12-20	link_added	Ucom CJSC (AS8932) now takes transit from Durand do Brasil Ltda (AS22356), confirmed over 2 runs
+2026-12-20	link_added	Viva Armenia CJSC (AS43733) now takes transit from Hivane Association (AS34019), confirmed over 2 runs
+2026-12-20	link_removed	Telecom Armenia OJSC (AS12297) no longer takes transit from CETIN Ltd. Belgrade (AS15958), confirmed over 2 runs
+2026-12-20	link_removed	Telecom Armenia OJSC (AS12297) no longer takes transit from Core-Backbone GmbH (AS33891), confirmed over 2 runs
+2026-12-20	link_removed	Telecom Armenia OJSC (AS12297) no longer takes transit from iFog GmbH (AS34927), confirmed over 2 runs
+2026-12-20	link_removed	Telecom Armenia OJSC (AS12297) no longer takes transit from Angola Cables (AS37468), confirmed over 2 runs
+2026-12-20	link_removed	Ucom CJSC (AS8932) no longer takes transit from Angola Cables (AS37468), confirmed over 2 runs
+2026-12-20	asn_down	Ucom CJSC (AS211092) stopped announcing routes
+2026-12-20	asn_up	HayPost CJSC (AS219028) started announcing routes
+2026-12-20	asn_up	Sundy Systems LLC (AS219244) started announcing routes

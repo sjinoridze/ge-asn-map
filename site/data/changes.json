@@ -1,85 +1,142 @@
 {
- "built": "2026-12-19 06:20 UTC",
+ "built": "2026-12-20 06:26 UTC",
  "window_days": 30,
  "last_run": {
-  "date": "2026-12-19",
-  "since": "2026-12-18",
+  "date": "2026-12-20",
+  "since": "2026-12-19",
   "items": [
    {
     "kind": "link_added",
-    "src": "AS15958",
-    "dst": "AS29049",
-    "text": "Delta Telecom Ltd (AS29049) now takes transit from CETIN Ltd. Belgrade (AS15958), confirmed over 2 runs"
+    "src": "AS12297",
+    "dst": "AS34492",
+    "text": "MEDIA LIFE LLC (AS34492) now takes transit from Telecom Armenia OJSC (AS12297), confirmed over 2 runs"
    },
    {
     "kind": "link_added",
     "src": "AS22356",
-    "dst": "AS196925",
-    "text": "Azertelecom LLC (AS196925) now takes transit from Durand do Brasil Ltda (AS22356), confirmed over 2 runs"
+    "dst": "AS12297",
+    "text": "Telecom Armenia OJSC (AS12297) now takes transit from Durand do Brasil Ltda (AS22356), confirmed over 2 runs"
    },
    {
     "kind": "link_added",
-    "src": "AS24482",
-    "dst": "AS29049",
-    "text": "Delta Telecom Ltd (AS29049) now takes transit from SG.GS (AS24482), confirmed over 2 runs"
+    "src": "AS22356",
+    "dst": "AS8932",
+    "text": "Ucom CJSC (AS8932) now takes transit from Durand do Brasil Ltda (AS22356), confirmed over 2 runs"
    },
    {
     "kind": "link_added",
-    "src": "AS35625",
-    "dst": "AS29049",
-    "text": "Delta Telecom Ltd (AS29049) now takes transit from Eurofiber France SAS (AS35625), confirmed over 2 runs"
-   },
-   {
-    "kind": "link_added",
-    "src": "AS44324",
-    "dst": "AS219310",
-    "text": "EMIRASLAN EMIRASLANOV (AS219310) now takes transit from MoeDove LLC (AS44324), confirmed over 2 runs"
-   },
-   {
-    "kind": "link_added",
-    "src": "AS56655",
-    "dst": "AS29049",
-    "text": "Delta Telecom Ltd (AS29049) now takes transit from Gigahost AS (AS56655), confirmed over 2 runs"
-   },
-   {
-    "kind": "link_added",
-    "src": "AS61049",
-    "dst": "AS29049",
-    "text": "Delta Telecom Ltd (AS29049) now takes transit from Exascale Ltd (AS61049), confirmed over 2 runs"
-   },
-   {
-    "kind": "link_added",
-    "src": "AS8218",
-    "dst": "AS29049",
-    "text": "Delta Telecom Ltd (AS29049) now takes transit from Zayo Infrastructure France SA (AS8218), confirmed over 2 runs"
-   },
-   {
-    "kind": "link_added",
-    "src": "AS9198",
-    "dst": "AS29049",
-    "text": "Delta Telecom Ltd (AS29049) now takes transit from JSC Kazakhtelecom (AS9198), confirmed over 2 runs"
+    "src": "AS34019",
+    "dst": "AS43733",
+    "text": "Viva Armenia CJSC (AS43733) now takes transit from Hivane Association (AS34019), confirmed over 2 runs"
    },
    {
     "kind": "link_removed",
-    "src": "AS215017",
-    "dst": "AS214946",
-    "text": "EMIRASLAN EMIRASLANOV (AS214946) no longer takes transit from EMIRASLAN EMIRASLANOV (AS215017), confirmed over 2 runs"
+    "src": "AS15958",
+    "dst": "AS12297",
+    "text": "Telecom Armenia OJSC (AS12297) no longer takes transit from CETIN Ltd. Belgrade (AS15958), confirmed over 2 runs"
+   },
+   {
+    "kind": "link_removed",
+    "src": "AS33891",
+    "dst": "AS12297",
+    "text": "Telecom Armenia OJSC (AS12297) no longer takes transit from Core-Backbone GmbH (AS33891), confirmed over 2 runs"
+   },
+   {
+    "kind": "link_removed",
+    "src": "AS34927",
+    "dst": "AS12297",
+    "text": "Telecom Armenia OJSC (AS12297) no longer takes transit from iFog GmbH (AS34927), confirmed over 2 runs"
    },
    {
     "kind": "link_removed",
     "src": "AS37468",
-    "dst": "AS196925",
-    "text": "Azertelecom LLC (AS196925) no longer takes transit from Angola Cables (AS37468), confirmed over 2 runs"
+    "dst": "AS12297",
+    "text": "Telecom Armenia OJSC (AS12297) no longer takes transit from Angola Cables (AS37468), confirmed over 2 runs"
    },
    {
     "kind": "link_removed",
-    "src": "AS47272",
-    "dst": "AS219310",
-    "text": "EMIRASLAN EMIRASLANOV (AS219310) no longer takes transit from HYEHOST LLC (AS47272), confirmed over 2 runs"
+    "src": "AS37468",
+    "dst": "AS8932",
+    "text": "Ucom CJSC (AS8932) no longer takes transit from Angola Cables (AS37468), confirmed over 2 runs"
+   },
+   {
+    "kind": "asn_down",
+    "src": "AS211092",
+    "text": "Ucom CJSC (AS211092) stopped announcing routes"
+   },
+   {
+    "kind": "asn_up",
+    "src": "AS219028",
+    "text": "HayPost CJSC (AS219028) started announcing routes"
+   },
+   {
+    "kind": "asn_up",
+    "src": "AS219244",
+    "text": "Sundy Systems LLC (AS219244) started announcing routes"
    }
   ]
  },
  "recent": [
+  {
+   "date": "2026-12-20",
+   "kind": "asn_up",
+   "text": "Sundy Systems LLC (AS219244) started announcing routes"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "asn_up",
+   "text": "HayPost CJSC (AS219028) started announcing routes"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "asn_down",
+   "text": "Ucom CJSC (AS211092) stopped announcing routes"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "link_removed",
+   "text": "Ucom CJSC (AS8932) no longer takes transit from Angola Cables (AS37468), confirmed over 2 runs"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "link_removed",
+   "text": "Telecom Armenia OJSC (AS12297) no longer takes transit from Angola Cables (AS37468), confirmed over 2 runs"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "link_removed",
+   "text": "Telecom Armenia OJSC (AS12297) no longer takes transit from iFog GmbH (AS34927), confirmed over 2 runs"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "link_removed",
+   "text": "Telecom Armenia OJSC (AS12297) no longer takes transit from Core-Backbone GmbH (AS33891), confirmed over 2 runs"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "link_removed",
+   "text": "Telecom Armenia OJSC (AS12297) no longer takes transit from CETIN Ltd. Belgrade (AS15958), confirmed over 2 runs"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "link_added",
+   "text": "Viva Armenia CJSC (AS43733) now takes transit from Hivane Association (AS34019), confirmed over 2 runs"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "link_added",
+   "text": "Ucom CJSC (AS8932) now takes transit from Durand do Brasil Ltda (AS22356), confirmed over 2 runs"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "link_added",
+   "text": "Telecom Armenia OJSC (AS12297) now takes transit from Durand do Brasil Ltda (AS22356), confirmed over 2 runs"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "link_added",
+   "text": "MEDIA LIFE LLC (AS34492) now takes transit from Telecom Armenia OJSC (AS12297), confirmed over 2 runs"
+  },
   {
    "date": "2026-12-19",
    "kind": "link_removed",
@@ -784,26 +841,6 @@
    "date": "2026-11-20",
    "kind": "link_removed",
    "text": "GNC-Alfa CJSC (AS49800) no longer takes transit from BioNet LLC (AS42991), confirmed over 2 runs"
-  },
-  {
-   "date": "2026-11-19",
-   "kind": "asn_up",
-   "text": "Azerlotereya Open Joint Stock Company (AS218079) started announcing routes"
-  },
-  {
-   "date": "2026-11-19",
-   "kind": "link_added",
-   "text": "Cloudflare Inc. (AS14789) now takes transit from AG Telekom MMC. (AS57293), confirmed over 2 runs"
-  },
-  {
-   "date": "2026-11-19",
-   "kind": "link_added",
-   "text": "Azertelecom LLC (AS196925) now takes transit from Nine Internet Solutions AG (AS29691), confirmed over 2 runs"
-  },
-  {
-   "date": "2026-11-19",
-   "kind": "link_added",
-   "text": "Nariman Mammadov (AS218346) now takes transit from Furkan Kasap trading as Phoenix Sunucum Internet Hizmetleri (AS213958), confirmed over 2 runs"
   }
  ]
 }
