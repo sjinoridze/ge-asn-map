@@ -1,82 +1,43 @@
 {
- "built": "2026-12-20 06:26 UTC",
+ "built": "2026-12-21 07:24 UTC",
  "window_days": 30,
  "last_run": {
-  "date": "2026-12-20",
-  "since": "2026-12-19",
+  "date": "2026-12-21",
+  "since": "2026-12-20",
   "items": [
    {
-    "kind": "link_added",
-    "src": "AS12297",
-    "dst": "AS34492",
-    "text": "MEDIA LIFE LLC (AS34492) now takes transit from Telecom Armenia OJSC (AS12297), confirmed over 2 runs"
+    "kind": "asn_up",
+    "src": "AS217836",
+    "text": "Kseniia Glushkova (AS217836) started announcing routes"
    },
    {
-    "kind": "link_added",
-    "src": "AS22356",
-    "dst": "AS12297",
-    "text": "Telecom Armenia OJSC (AS12297) now takes transit from Durand do Brasil Ltda (AS22356), confirmed over 2 runs"
-   },
-   {
-    "kind": "link_added",
-    "src": "AS22356",
-    "dst": "AS8932",
-    "text": "Ucom CJSC (AS8932) now takes transit from Durand do Brasil Ltda (AS22356), confirmed over 2 runs"
-   },
-   {
-    "kind": "link_added",
-    "src": "AS34019",
-    "dst": "AS43733",
-    "text": "Viva Armenia CJSC (AS43733) now takes transit from Hivane Association (AS34019), confirmed over 2 runs"
-   },
-   {
-    "kind": "link_removed",
-    "src": "AS15958",
-    "dst": "AS12297",
-    "text": "Telecom Armenia OJSC (AS12297) no longer takes transit from CETIN Ltd. Belgrade (AS15958), confirmed over 2 runs"
-   },
-   {
-    "kind": "link_removed",
-    "src": "AS33891",
-    "dst": "AS12297",
-    "text": "Telecom Armenia OJSC (AS12297) no longer takes transit from Core-Backbone GmbH (AS33891), confirmed over 2 runs"
-   },
-   {
-    "kind": "link_removed",
-    "src": "AS34927",
-    "dst": "AS12297",
-    "text": "Telecom Armenia OJSC (AS12297) no longer takes transit from iFog GmbH (AS34927), confirmed over 2 runs"
-   },
-   {
-    "kind": "link_removed",
-    "src": "AS37468",
-    "dst": "AS12297",
-    "text": "Telecom Armenia OJSC (AS12297) no longer takes transit from Angola Cables (AS37468), confirmed over 2 runs"
-   },
-   {
-    "kind": "link_removed",
-    "src": "AS37468",
-    "dst": "AS8932",
-    "text": "Ucom CJSC (AS8932) no longer takes transit from Angola Cables (AS37468), confirmed over 2 runs"
+    "kind": "asn_up",
+    "src": "AS217860",
+    "text": "OLGA PRIBAVKINA (AS217860) started announcing routes"
    },
    {
     "kind": "asn_down",
-    "src": "AS211092",
-    "text": "Ucom CJSC (AS211092) stopped announcing routes"
-   },
-   {
-    "kind": "asn_up",
-    "src": "AS219028",
-    "text": "HayPost CJSC (AS219028) started announcing routes"
-   },
-   {
-    "kind": "asn_up",
-    "src": "AS219244",
-    "text": "Sundy Systems LLC (AS219244) started announcing routes"
+    "src": "AS34666",
+    "text": "JSC Global Erty (AS34666) stopped announcing routes"
    }
   ]
  },
  "recent": [
+  {
+   "date": "2026-12-21",
+   "kind": "asn_down",
+   "text": "JSC Global Erty (AS34666) stopped announcing routes"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "asn_up",
+   "text": "OLGA PRIBAVKINA (AS217860) started announcing routes"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "asn_up",
+   "text": "Kseniia Glushkova (AS217836) started announcing routes"
+  },
   {
    "date": "2026-12-20",
    "kind": "asn_up",
@@ -831,16 +792,6 @@
    "date": "2026-11-21",
    "kind": "asn_up",
    "text": "SmartNet LLC (AS210824) started announcing routes"
-  },
-  {
-   "date": "2026-11-20",
-   "kind": "asn_up",
-   "text": "Telecom Armenia OJSC (AS35303) started announcing routes"
-  },
-  {
-   "date": "2026-11-20",
-   "kind": "link_removed",
-   "text": "GNC-Alfa CJSC (AS49800) no longer takes transit from BioNet LLC (AS42991), confirmed over 2 runs"
   }
  ]
 }
