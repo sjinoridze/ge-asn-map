@@ -1041,3 +1041,20 @@
 2026-12-22	link_added	MEDIANOVA INTERNET HIZMETLERI VE TICARET ANONIM SIRKETI (AS21245) now takes transit from Azertelecom LLC (AS196925), confirmed over 2 runs
 2026-12-22	link_added	Delta Telecom Ltd (AS29049) now takes transit from F5 Networks SARL (AS35280), confirmed over 2 runs
 2026-12-22	link_added	Azertelecom LLC (AS196925) now takes transit from Telecom IT Solutions SRL (AS47734), confirmed over 2 runs
+2026-12-23	link_added	Ucom CJSC (AS8932) now takes transit from SURF B.V. (AS1103), confirmed over 2 runs
+2026-12-23	link_added	Ucom CJSC (AS8932) now takes transit from IT.Gate S.p.A. (AS12779), confirmed over 2 runs
+2026-12-23	link_added	Sundy Systems LLC (AS219244) now takes transit from Tizian Maxime Weigt trading as TMW Global Networks (AS215828), confirmed over 2 runs
+2026-12-23	link_added	Ucom CJSC (AS8932) now takes transit from WIIT AG (AS24961), confirmed over 2 runs
+2026-12-23	link_added	Ucom CJSC (AS8932) now takes transit from IELO-LIAZO SERVICES SAS (AS29075), confirmed over 2 runs
+2026-12-23	link_added	Ucom CJSC (AS8932) now takes transit from Nine Internet Solutions AG (AS29691), confirmed over 2 runs
+2026-12-23	link_added	Ucom CJSC (AS8932) now takes transit from meerfarbig GmbH & Co. KG (AS34549), confirmed over 2 runs
+2026-12-23	link_added	Ucom CJSC (AS8932) now takes transit from Eurofiber France SAS (AS35625), confirmed over 2 runs
+2026-12-23	link_added	Telecom Armenia OJSC (AS12297) now takes transit from Telecom IT Solutions SRL (AS47734), confirmed over 2 runs
+2026-12-23	link_added	Ucom CJSC (AS8932) now takes transit from Telecom IT Solutions SRL (AS47734), confirmed over 2 runs
+2026-12-23	link_added	Ucom CJSC (AS8932) now takes transit from Stadtwerke Feldkirch (AS48362), confirmed over 2 runs
+2026-12-23	link_added	Ucom CJSC (AS8932) now takes transit from Inter.link GmbH (AS5405), confirmed over 2 runs
+2026-12-23	link_added	Ucom CJSC (AS8932) now takes transit from Administracion Nacional de Telecomunicaciones (AS6057), confirmed over 2 runs
+2026-12-23	link_added	Ucom CJSC (AS8932) now takes transit from GlobalConnect AB (AS6797), confirmed over 2 runs
+2026-12-23	link_added	HayPost CJSC (AS219028) now takes transit from Ucom CJSC (AS8932), confirmed over 2 runs
+2026-12-23	link_removed	SOFT CONSTRUCT CJSC (AS199062) no longer takes transit from Telecom Armenia OJSC (AS12297), confirmed over 2 runs
+2026-12-23	link_removed	Ucom CJSC (AS8932) no longer takes transit from NTS workspace AG (AS15576), confirmed over 2 runs

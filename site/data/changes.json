@@ -1,31 +1,200 @@
 {
- "built": "2026-12-22 07:39 UTC",
+ "built": "2026-12-23 07:23 UTC",
  "window_days": 30,
  "last_run": {
-  "date": "2026-12-22",
-  "since": "2026-12-21",
+  "date": "2026-12-23",
+  "since": "2026-12-22",
   "items": [
    {
     "kind": "link_added",
-    "src": "AS196925",
-    "dst": "AS21245",
-    "text": "MEDIANOVA INTERNET HIZMETLERI VE TICARET ANONIM SIRKETI (AS21245) now takes transit from Azertelecom LLC (AS196925), confirmed over 2 runs"
+    "src": "AS1103",
+    "dst": "AS8932",
+    "text": "Ucom CJSC (AS8932) now takes transit from SURF B.V. (AS1103), confirmed over 2 runs"
    },
    {
     "kind": "link_added",
-    "src": "AS35280",
-    "dst": "AS29049",
-    "text": "Delta Telecom Ltd (AS29049) now takes transit from F5 Networks SARL (AS35280), confirmed over 2 runs"
+    "src": "AS12779",
+    "dst": "AS8932",
+    "text": "Ucom CJSC (AS8932) now takes transit from IT.Gate S.p.A. (AS12779), confirmed over 2 runs"
+   },
+   {
+    "kind": "link_added",
+    "src": "AS215828",
+    "dst": "AS219244",
+    "text": "Sundy Systems LLC (AS219244) now takes transit from Tizian Maxime Weigt trading as TMW Global Networks (AS215828), confirmed over 2 runs"
+   },
+   {
+    "kind": "link_added",
+    "src": "AS24961",
+    "dst": "AS8932",
+    "text": "Ucom CJSC (AS8932) now takes transit from WIIT AG (AS24961), confirmed over 2 runs"
+   },
+   {
+    "kind": "link_added",
+    "src": "AS29075",
+    "dst": "AS8932",
+    "text": "Ucom CJSC (AS8932) now takes transit from IELO-LIAZO SERVICES SAS (AS29075), confirmed over 2 runs"
+   },
+   {
+    "kind": "link_added",
+    "src": "AS29691",
+    "dst": "AS8932",
+    "text": "Ucom CJSC (AS8932) now takes transit from Nine Internet Solutions AG (AS29691), confirmed over 2 runs"
+   },
+   {
+    "kind": "link_added",
+    "src": "AS34549",
+    "dst": "AS8932",
+    "text": "Ucom CJSC (AS8932) now takes transit from meerfarbig GmbH & Co. KG (AS34549), confirmed over 2 runs"
+   },
+   {
+    "kind": "link_added",
+    "src": "AS35625",
+    "dst": "AS8932",
+    "text": "Ucom CJSC (AS8932) now takes transit from Eurofiber France SAS (AS35625), confirmed over 2 runs"
    },
    {
     "kind": "link_added",
     "src": "AS47734",
-    "dst": "AS196925",
-    "text": "Azertelecom LLC (AS196925) now takes transit from Telecom IT Solutions SRL (AS47734), confirmed over 2 runs"
+    "dst": "AS12297",
+    "text": "Telecom Armenia OJSC (AS12297) now takes transit from Telecom IT Solutions SRL (AS47734), confirmed over 2 runs"
+   },
+   {
+    "kind": "link_added",
+    "src": "AS47734",
+    "dst": "AS8932",
+    "text": "Ucom CJSC (AS8932) now takes transit from Telecom IT Solutions SRL (AS47734), confirmed over 2 runs"
+   },
+   {
+    "kind": "link_added",
+    "src": "AS48362",
+    "dst": "AS8932",
+    "text": "Ucom CJSC (AS8932) now takes transit from Stadtwerke Feldkirch (AS48362), confirmed over 2 runs"
+   },
+   {
+    "kind": "link_added",
+    "src": "AS5405",
+    "dst": "AS8932",
+    "text": "Ucom CJSC (AS8932) now takes transit from Inter.link GmbH (AS5405), confirmed over 2 runs"
+   },
+   {
+    "kind": "link_added",
+    "src": "AS6057",
+    "dst": "AS8932",
+    "text": "Ucom CJSC (AS8932) now takes transit from Administracion Nacional de Telecomunicaciones (AS6057), confirmed over 2 runs"
+   },
+   {
+    "kind": "link_added",
+    "src": "AS6797",
+    "dst": "AS8932",
+    "text": "Ucom CJSC (AS8932) now takes transit from GlobalConnect AB (AS6797), confirmed over 2 runs"
+   },
+   {
+    "kind": "link_added",
+    "src": "AS8932",
+    "dst": "AS219028",
+    "text": "HayPost CJSC (AS219028) now takes transit from Ucom CJSC (AS8932), confirmed over 2 runs"
+   },
+   {
+    "kind": "link_removed",
+    "src": "AS12297",
+    "dst": "AS199062",
+    "text": "SOFT CONSTRUCT CJSC (AS199062) no longer takes transit from Telecom Armenia OJSC (AS12297), confirmed over 2 runs"
+   },
+   {
+    "kind": "link_removed",
+    "src": "AS15576",
+    "dst": "AS8932",
+    "text": "Ucom CJSC (AS8932) no longer takes transit from NTS workspace AG (AS15576), confirmed over 2 runs"
    }
   ]
  },
  "recent": [
+  {
+   "date": "2026-12-23",
+   "kind": "link_removed",
+   "text": "Ucom CJSC (AS8932) no longer takes transit from NTS workspace AG (AS15576), confirmed over 2 runs"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "link_removed",
+   "text": "SOFT CONSTRUCT CJSC (AS199062) no longer takes transit from Telecom Armenia OJSC (AS12297), confirmed over 2 runs"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "link_added",
+   "text": "HayPost CJSC (AS219028) now takes transit from Ucom CJSC (AS8932), confirmed over 2 runs"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "link_added",
+   "text": "Ucom CJSC (AS8932) now takes transit from GlobalConnect AB (AS6797), confirmed over 2 runs"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "link_added",
+   "text": "Ucom CJSC (AS8932) now takes transit from Administracion Nacional de Telecomunicaciones (AS6057), confirmed over 2 runs"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "link_added",
+   "text": "Ucom CJSC (AS8932) now takes transit from Inter.link GmbH (AS5405), confirmed over 2 runs"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "link_added",
+   "text": "Ucom CJSC (AS8932) now takes transit from Stadtwerke Feldkirch (AS48362), confirmed over 2 runs"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "link_added",
+   "text": "Ucom CJSC (AS8932) now takes transit from Telecom IT Solutions SRL (AS47734), confirmed over 2 runs"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "link_added",
+   "text": "Telecom Armenia OJSC (AS12297) now takes transit from Telecom IT Solutions SRL (AS47734), confirmed over 2 runs"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "link_added",
+   "text": "Ucom CJSC (AS8932) now takes transit from Eurofiber France SAS (AS35625), confirmed over 2 runs"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "link_added",
+   "text": "Ucom CJSC (AS8932) now takes transit from meerfarbig GmbH & Co. KG (AS34549), confirmed over 2 runs"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "link_added",
+   "text": "Ucom CJSC (AS8932) now takes transit from Nine Internet Solutions AG (AS29691), confirmed over 2 runs"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "link_added",
+   "text": "Ucom CJSC (AS8932) now takes transit from IELO-LIAZO SERVICES SAS (AS29075), confirmed over 2 runs"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "link_added",
+   "text": "Ucom CJSC (AS8932) now takes transit from WIIT AG (AS24961), confirmed over 2 runs"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "link_added",
+   "text": "Sundy Systems LLC (AS219244) now takes transit from Tizian Maxime Weigt trading as TMW Global Networks (AS215828), confirmed over 2 runs"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "link_added",
+   "text": "Ucom CJSC (AS8932) now takes transit from IT.Gate S.p.A. (AS12779), confirmed over 2 runs"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "link_added",
+   "text": "Ucom CJSC (AS8932) now takes transit from SURF B.V. (AS1103), confirmed over 2 runs"
+  },
   {
    "date": "2026-12-22",
    "kind": "link_added",
@@ -725,81 +894,6 @@
    "date": "2026-11-23",
    "kind": "link_added",
    "text": "RETN Limited (AS9002) now takes transit from Arpinet LLC (AS201986), confirmed over 2 runs"
-  },
-  {
-   "date": "2026-11-22",
-   "kind": "link_removed",
-   "text": "Nariman Mammadov (AS218346) no longer takes transit from Openfactory GmbH (AS41051), confirmed over 2 runs"
-  },
-  {
-   "date": "2026-11-22",
-   "kind": "link_removed",
-   "text": "Nariman Mammadov (AS218346) no longer takes transit from Bobeica Mihaita David (AS218995), confirmed over 2 runs"
-  },
-  {
-   "date": "2026-11-22",
-   "kind": "link_removed",
-   "text": "Nariman Mammadov (AS218346) no longer takes transit from Viktor Nesmeianov (AS218569), confirmed over 2 runs"
-  },
-  {
-   "date": "2026-11-22",
-   "kind": "link_removed",
-   "text": "Nariman Mammadov (AS218346) no longer takes transit from Justas Gudynas (AS215899), confirmed over 2 runs"
-  },
-  {
-   "date": "2026-11-22",
-   "kind": "link_removed",
-   "text": "Nariman Mammadov (AS218346) no longer takes transit from iFog GmbH (AS209533), confirmed over 2 runs"
-  },
-  {
-   "date": "2026-11-22",
-   "kind": "link_removed",
-   "text": "EMIRASLAN EMIRASLANOV (AS219310) no longer takes transit from Vladyslav Koba (AS197324), confirmed over 2 runs"
-  },
-  {
-   "date": "2026-11-22",
-   "kind": "link_added",
-   "text": "Delta Telecom Ltd (AS29049) now takes transit from Datacamp Limited (AS60068), confirmed over 2 runs"
-  },
-  {
-   "date": "2026-11-22",
-   "kind": "link_added",
-   "text": "Delta Telecom Ltd (AS29049) now takes transit from Nessus GmbH (AS47692), confirmed over 2 runs"
-  },
-  {
-   "date": "2026-11-22",
-   "kind": "link_added",
-   "text": "Nariman Mammadov (AS218346) now takes transit from JEZA CLOUD LLC (AS218452), confirmed over 2 runs"
-  },
-  {
-   "date": "2026-11-22",
-   "kind": "link_added",
-   "text": "EMIRASLAN EMIRASLANOV (AS215017) now takes transit from JEZA CLOUD LLC (AS218452), confirmed over 2 runs"
-  },
-  {
-   "date": "2026-11-22",
-   "kind": "link_added",
-   "text": "Ulduz Net LLC (AS218658) now takes transit from NEOTELECOM SERVICES LLC (AS216232), confirmed over 2 runs"
-  },
-  {
-   "date": "2026-11-22",
-   "kind": "link_added",
-   "text": "EMIRASLAN EMIRASLANOV (AS214946) now takes transit from EMIRASLAN EMIRASLANOV (AS215017), confirmed over 2 runs"
-  },
-  {
-   "date": "2026-11-22",
-   "kind": "link_added",
-   "text": "EMIRASLAN EMIRASLANOV (AS219310) now takes transit from Packet Loss LTD (AS202831), confirmed over 2 runs"
-  },
-  {
-   "date": "2026-11-22",
-   "kind": "link_added",
-   "text": "Delta Telecom Ltd (AS29049) now takes transit from Azertelecom LLC (AS196925), confirmed over 2 runs"
-  },
-  {
-   "date": "2026-11-22",
-   "kind": "link_added",
-   "text": "Delta Telecom Ltd (AS29049) now takes transit from SURF B.V. (AS1103), confirmed over 2 runs"
   }
  ]
 }
