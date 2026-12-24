@@ -1058,3 +1058,8 @@
 2026-12-23	link_added	HayPost CJSC (AS219028) now takes transit from Ucom CJSC (AS8932), confirmed over 2 runs
 2026-12-23	link_removed	SOFT CONSTRUCT CJSC (AS199062) no longer takes transit from Telecom Armenia OJSC (AS12297), confirmed over 2 runs
 2026-12-23	link_removed	Ucom CJSC (AS8932) no longer takes transit from NTS workspace AG (AS15576), confirmed over 2 runs
+2026-12-24	link_added	Vladislav Doniy (AS219506) now takes transit from STENCLOUD LLC (AS197666), confirmed over 2 runs
+2026-12-24	link_added	Murtazali Ustarov trading as Alius (AS207057) now takes transit from BiMajLink d.o.o. (AS62255), confirmed over 2 runs
+2026-12-24	link_added	Kseniia Glushkova (AS217836) now takes transit from GTHost (AS63023), confirmed over 2 runs
+2026-12-24	link_added	OLGA PRIBAVKINA (AS217860) now takes transit from GTHost (AS63023), confirmed over 2 runs
+2026-12-24	asn_up	JSC Global Erty (AS34666) started announcing routes
