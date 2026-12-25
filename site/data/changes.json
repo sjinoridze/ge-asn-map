@@ -1,42 +1,123 @@
 {
- "built": "2026-12-24 07:36 UTC",
+ "built": "2026-12-25 07:45 UTC",
  "window_days": 30,
  "last_run": {
-  "date": "2026-12-24",
-  "since": "2026-12-23",
+  "date": "2026-12-25",
+  "since": "2026-12-24",
   "items": [
    {
     "kind": "link_added",
-    "src": "AS197666",
-    "dst": "AS219506",
-    "text": "Vladislav Doniy (AS219506) now takes transit from STENCLOUD LLC (AS197666), confirmed over 2 runs"
+    "src": "AS137409",
+    "dst": "AS196925",
+    "text": "Azertelecom LLC (AS196925) now takes transit from GSL Networks Pty LTD (AS137409), confirmed over 2 runs"
    },
    {
     "kind": "link_added",
-    "src": "AS62255",
-    "dst": "AS207057",
-    "text": "Murtazali Ustarov trading as Alius (AS207057) now takes transit from BiMajLink d.o.o. (AS62255), confirmed over 2 runs"
+    "src": "AS137409",
+    "dst": "AS29049",
+    "text": "Delta Telecom Ltd (AS29049) now takes transit from GSL Networks Pty LTD (AS137409), confirmed over 2 runs"
    },
    {
     "kind": "link_added",
-    "src": "AS63023",
-    "dst": "AS217836",
-    "text": "Kseniia Glushkova (AS217836) now takes transit from GTHost (AS63023), confirmed over 2 runs"
+    "src": "AS215017",
+    "dst": "AS214946",
+    "text": "EMIRASLAN EMIRASLANOV (AS214946) now takes transit from EMIRASLAN EMIRASLANOV (AS215017), confirmed over 2 runs"
    },
    {
     "kind": "link_added",
-    "src": "AS63023",
-    "dst": "AS217860",
-    "text": "OLGA PRIBAVKINA (AS217860) now takes transit from GTHost (AS63023), confirmed over 2 runs"
+    "src": "AS7195",
+    "dst": "AS29049",
+    "text": "Delta Telecom Ltd (AS29049) now takes transit from EDGEUNO S.A.S (AS7195), confirmed over 2 runs"
    },
    {
-    "kind": "asn_up",
-    "src": "AS34666",
-    "text": "JSC Global Erty (AS34666) started announcing routes"
+    "kind": "link_removed",
+    "src": "AS15958",
+    "dst": "AS29049",
+    "text": "Delta Telecom Ltd (AS29049) no longer takes transit from CETIN Ltd. Belgrade (AS15958), confirmed over 2 runs"
+   },
+   {
+    "kind": "link_removed",
+    "src": "AS24482",
+    "dst": "AS29049",
+    "text": "Delta Telecom Ltd (AS29049) no longer takes transit from SG.GS (AS24482), confirmed over 2 runs"
+   },
+   {
+    "kind": "link_removed",
+    "src": "AS47692",
+    "dst": "AS29049",
+    "text": "Delta Telecom Ltd (AS29049) no longer takes transit from Nessus GmbH (AS47692), confirmed over 2 runs"
+   },
+   {
+    "kind": "link_removed",
+    "src": "AS56655",
+    "dst": "AS29049",
+    "text": "Delta Telecom Ltd (AS29049) no longer takes transit from Gigahost AS (AS56655), confirmed over 2 runs"
+   },
+   {
+    "kind": "link_removed",
+    "src": "AS61049",
+    "dst": "AS29049",
+    "text": "Delta Telecom Ltd (AS29049) no longer takes transit from Exascale Ltd (AS61049), confirmed over 2 runs"
+   },
+   {
+    "kind": "link_removed",
+    "src": "AS9198",
+    "dst": "AS29049",
+    "text": "Delta Telecom Ltd (AS29049) no longer takes transit from JSC Kazakhtelecom (AS9198), confirmed over 2 runs"
    }
   ]
  },
  "recent": [
+  {
+   "date": "2026-12-25",
+   "kind": "link_removed",
+   "text": "Delta Telecom Ltd (AS29049) no longer takes transit from JSC Kazakhtelecom (AS9198), confirmed over 2 runs"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "link_removed",
+   "text": "Delta Telecom Ltd (AS29049) no longer takes transit from Exascale Ltd (AS61049), confirmed over 2 runs"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "link_removed",
+   "text": "Delta Telecom Ltd (AS29049) no longer takes transit from Gigahost AS (AS56655), confirmed over 2 runs"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "link_removed",
+   "text": "Delta Telecom Ltd (AS29049) no longer takes transit from Nessus GmbH (AS47692), confirmed over 2 runs"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "link_removed",
+   "text": "Delta Telecom Ltd (AS29049) no longer takes transit from SG.GS (AS24482), confirmed over 2 runs"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "link_removed",
+   "text": "Delta Telecom Ltd (AS29049) no longer takes transit from CETIN Ltd. Belgrade (AS15958), confirmed over 2 runs"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "link_added",
+   "text": "Delta Telecom Ltd (AS29049) now takes transit from EDGEUNO S.A.S (AS7195), confirmed over 2 runs"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "link_added",
+   "text": "EMIRASLAN EMIRASLANOV (AS214946) now takes transit from EMIRASLAN EMIRASLANOV (AS215017), confirmed over 2 runs"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "link_added",
+   "text": "Delta Telecom Ltd (AS29049) now takes transit from GSL Networks Pty LTD (AS137409), confirmed over 2 runs"
+  },
+  {
+   "date": "2026-12-25",
+   "kind": "link_added",
+   "text": "Azertelecom LLC (AS196925) now takes transit from GSL Networks Pty LTD (AS137409), confirmed over 2 runs"
+  },
   {
    "date": "2026-12-24",
    "kind": "asn_up",
@@ -821,11 +902,6 @@
    "date": "2026-11-25",
    "kind": "asn_down",
    "text": "Azerlotereya Open Joint Stock Company (AS218079) stopped announcing routes"
-  },
-  {
-   "date": "2026-11-24",
-   "kind": "link_added",
-   "text": "Sandro Kvekveskiri (AS218025) now takes transit from Ferdinand Zink trading as Tube-Hosting (AS49581), confirmed over 2 runs"
   }
  ]
 }

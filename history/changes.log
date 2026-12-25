@@ -1063,3 +1063,13 @@
 2026-12-24	link_added	Kseniia Glushkova (AS217836) now takes transit from GTHost (AS63023), confirmed over 2 runs
 2026-12-24	link_added	OLGA PRIBAVKINA (AS217860) now takes transit from GTHost (AS63023), confirmed over 2 runs
 2026-12-24	asn_up	JSC Global Erty (AS34666) started announcing routes
+2026-12-25	link_added	Azertelecom LLC (AS196925) now takes transit from GSL Networks Pty LTD (AS137409), confirmed over 2 runs
+2026-12-25	link_added	Delta Telecom Ltd (AS29049) now takes transit from GSL Networks Pty LTD (AS137409), confirmed over 2 runs
+2026-12-25	link_added	EMIRASLAN EMIRASLANOV (AS214946) now takes transit from EMIRASLAN EMIRASLANOV (AS215017), confirmed over 2 runs
+2026-12-25	link_added	Delta Telecom Ltd (AS29049) now takes transit from EDGEUNO S.A.S (AS7195), confirmed over 2 runs
+2026-12-25	link_removed	Delta Telecom Ltd (AS29049) no longer takes transit from CETIN Ltd. Belgrade (AS15958), confirmed over 2 runs
+2026-12-25	link_removed	Delta Telecom Ltd (AS29049) no longer takes transit from SG.GS (AS24482), confirmed over 2 runs
+2026-12-25	link_removed	Delta Telecom Ltd (AS29049) no longer takes transit from Nessus GmbH (AS47692), confirmed over 2 runs
+2026-12-25	link_removed	Delta Telecom Ltd (AS29049) no longer takes transit from Gigahost AS (AS56655), confirmed over 2 runs
+2026-12-25	link_removed	Delta Telecom Ltd (AS29049) no longer takes transit from Exascale Ltd (AS61049), confirmed over 2 runs
+2026-12-25	link_removed	Delta Telecom Ltd (AS29049) no longer takes transit from JSC Kazakhtelecom (AS9198), confirmed over 2 runs
