@@ -1073,3 +1073,13 @@
 2026-12-25	link_removed	Delta Telecom Ltd (AS29049) no longer takes transit from Gigahost AS (AS56655), confirmed over 2 runs
 2026-12-25	link_removed	Delta Telecom Ltd (AS29049) no longer takes transit from Exascale Ltd (AS61049), confirmed over 2 runs
 2026-12-25	link_removed	Delta Telecom Ltd (AS29049) no longer takes transit from JSC Kazakhtelecom (AS9198), confirmed over 2 runs
+2026-12-26	link_added	Telecom Armenia OJSC (AS12297) now takes transit from GSL Networks Pty LTD (AS137409), confirmed over 2 runs
+2026-12-26	link_added	Ucom CJSC (AS8932) now takes transit from GSL Networks Pty LTD (AS137409), confirmed over 2 runs
+2026-12-26	link_added	Ucom CJSC (AS8932) now takes transit from BR.Digital Telecom (AS14840), confirmed over 2 runs
+2026-12-26	link_added	Meganet HD LLC (AS212898) now takes transit from Viva Armenia CJSC (AS43733), confirmed over 2 runs
+2026-12-26	link_added	HayPost CJSC (AS219028) now takes transit from GNC-Alfa CJSC (AS49800), confirmed over 2 runs
+2026-12-26	link_added	Ucom CJSC (AS8932) now takes transit from VERIXI SA (AS6696), confirmed over 2 runs
+2026-12-26	link_added	Ucom CJSC (AS8932) now takes transit from Iway AG (AS8758), confirmed over 2 runs
+2026-12-26	link_added	Ultranet LLC (AS218847) now takes transit from Ucom CJSC (AS8932), confirmed over 2 runs
+2026-12-26	link_removed	Viva Armenia CJSC (AS43733) no longer takes transit from Hivane Association (AS34019), confirmed over 2 runs
+2026-12-26	asn_up	Ministry of Finance of the Republic of Armenia (AS218084) started announcing routes
