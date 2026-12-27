@@ -1,72 +1,46 @@
 {
- "built": "2026-12-26 07:22 UTC",
+ "built": "2026-12-27 07:22 UTC",
  "window_days": 30,
  "last_run": {
-  "date": "2026-12-26",
-  "since": "2026-12-25",
+  "date": "2026-12-27",
+  "since": "2026-12-26",
   "items": [
    {
     "kind": "link_added",
-    "src": "AS137409",
-    "dst": "AS12297",
-    "text": "Telecom Armenia OJSC (AS12297) now takes transit from GSL Networks Pty LTD (AS137409), confirmed over 2 runs"
+    "src": "AS200823",
+    "dst": "AS217729",
+    "text": "NEMEZIDAHOST LTD (AS217729) now takes transit from MHost LLC (AS200823), confirmed over 2 runs"
    },
    {
     "kind": "link_added",
-    "src": "AS137409",
-    "dst": "AS8932",
-    "text": "Ucom CJSC (AS8932) now takes transit from GSL Networks Pty LTD (AS137409), confirmed over 2 runs"
+    "src": "AS218615",
+    "dst": "AS217836",
+    "text": "Kseniia Glushkova (AS217836) now takes transit from WEYRO LTD (AS218615), confirmed over 2 runs"
    },
    {
     "kind": "link_added",
-    "src": "AS14840",
-    "dst": "AS8932",
-    "text": "Ucom CJSC (AS8932) now takes transit from BR.Digital Telecom (AS14840), confirmed over 2 runs"
-   },
-   {
-    "kind": "link_added",
-    "src": "AS43733",
-    "dst": "AS212898",
-    "text": "Meganet HD LLC (AS212898) now takes transit from Viva Armenia CJSC (AS43733), confirmed over 2 runs"
-   },
-   {
-    "kind": "link_added",
-    "src": "AS49800",
-    "dst": "AS219028",
-    "text": "HayPost CJSC (AS219028) now takes transit from GNC-Alfa CJSC (AS49800), confirmed over 2 runs"
-   },
-   {
-    "kind": "link_added",
-    "src": "AS6696",
-    "dst": "AS8932",
-    "text": "Ucom CJSC (AS8932) now takes transit from VERIXI SA (AS6696), confirmed over 2 runs"
-   },
-   {
-    "kind": "link_added",
-    "src": "AS8758",
-    "dst": "AS8932",
-    "text": "Ucom CJSC (AS8932) now takes transit from Iway AG (AS8758), confirmed over 2 runs"
-   },
-   {
-    "kind": "link_added",
-    "src": "AS8932",
-    "dst": "AS218847",
-    "text": "Ultranet LLC (AS218847) now takes transit from Ucom CJSC (AS8932), confirmed over 2 runs"
-   },
-   {
-    "kind": "link_removed",
-    "src": "AS34019",
-    "dst": "AS43733",
-    "text": "Viva Armenia CJSC (AS43733) no longer takes transit from Hivane Association (AS34019), confirmed over 2 runs"
-   },
-   {
-    "kind": "asn_up",
-    "src": "AS218084",
-    "text": "Ministry of Finance of the Republic of Armenia (AS218084) started announcing routes"
+    "src": "AS218615",
+    "dst": "AS217860",
+    "text": "OLGA PRIBAVKINA (AS217860) now takes transit from WEYRO LTD (AS218615), confirmed over 2 runs"
    }
   ]
  },
  "recent": [
+  {
+   "date": "2026-12-27",
+   "kind": "link_added",
+   "text": "OLGA PRIBAVKINA (AS217860) now takes transit from WEYRO LTD (AS218615), confirmed over 2 runs"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "link_added",
+   "text": "Kseniia Glushkova (AS217836) now takes transit from WEYRO LTD (AS218615), confirmed over 2 runs"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "link_added",
+   "text": "NEMEZIDAHOST LTD (AS217729) now takes transit from MHost LLC (AS200823), confirmed over 2 runs"
+  },
   {
    "date": "2026-12-26",
    "kind": "asn_up",
@@ -906,46 +880,6 @@
    "date": "2026-11-27",
    "kind": "link_added",
    "text": "SmartNet LLC (AS210824) now takes transit from Georgianairlink LLC (AS209046), confirmed over 2 runs"
-  },
-  {
-   "date": "2026-11-26",
-   "kind": "asn_down",
-   "text": "Narek Tadevosyan (AS211944) stopped announcing routes"
-  },
-  {
-   "date": "2026-11-26",
-   "kind": "link_removed",
-   "text": "Ucom CJSC (AS8932) no longer takes transit from atom86 BV (AS8455), confirmed over 2 runs"
-  },
-  {
-   "date": "2026-11-26",
-   "kind": "link_removed",
-   "text": "Ucom CJSC (AS8932) no longer takes transit from FBW NETWORKS SAS (AS49434), confirmed over 2 runs"
-  },
-  {
-   "date": "2026-11-26",
-   "kind": "link_removed",
-   "text": "Ucom CJSC (AS8932) no longer takes transit from Fiber Telecom S.p.A. (AS41327), confirmed over 2 runs"
-  },
-  {
-   "date": "2026-11-26",
-   "kind": "link_removed",
-   "text": "Ucom CJSC (AS8932) no longer takes transit from NTS workspace AG (AS15576), confirmed over 2 runs"
-  },
-  {
-   "date": "2026-11-26",
-   "kind": "link_added",
-   "text": "Ucom CJSC (AS8932) now takes transit from Inter.link GmbH (AS5405), confirmed over 2 runs"
-  },
-  {
-   "date": "2026-11-26",
-   "kind": "link_added",
-   "text": "GNC-Alfa CJSC (AS49800) now takes transit from BioNet LLC (AS42991), confirmed over 2 runs"
-  },
-  {
-   "date": "2026-11-26",
-   "kind": "link_added",
-   "text": "Ucom CJSC (AS8932) now takes transit from Chernyshov Aleksandr Aleksandrovich (AS202984), confirmed over 2 runs"
   }
  ]
 }

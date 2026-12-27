@@ -1083,3 +1083,6 @@
 2026-12-26	link_added	Ultranet LLC (AS218847) now takes transit from Ucom CJSC (AS8932), confirmed over 2 runs
 2026-12-26	link_removed	Viva Armenia CJSC (AS43733) no longer takes transit from Hivane Association (AS34019), confirmed over 2 runs
 2026-12-26	asn_up	Ministry of Finance of the Republic of Armenia (AS218084) started announcing routes
+2026-12-27	link_added	NEMEZIDAHOST LTD (AS217729) now takes transit from MHost LLC (AS200823), confirmed over 2 runs
+2026-12-27	link_added	Kseniia Glushkova (AS217836) now takes transit from WEYRO LTD (AS218615), confirmed over 2 runs
+2026-12-27	link_added	OLGA PRIBAVKINA (AS217860) now takes transit from WEYRO LTD (AS218615), confirmed over 2 runs
