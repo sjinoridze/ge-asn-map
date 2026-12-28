@@ -1086,3 +1086,6 @@
 2026-12-27	link_added	NEMEZIDAHOST LTD (AS217729) now takes transit from MHost LLC (AS200823), confirmed over 2 runs
 2026-12-27	link_added	Kseniia Glushkova (AS217836) now takes transit from WEYRO LTD (AS218615), confirmed over 2 runs
 2026-12-27	link_added	OLGA PRIBAVKINA (AS217860) now takes transit from WEYRO LTD (AS218615), confirmed over 2 runs
+2026-12-28	link_added	ATF TELECOM GROUP LLC (AS218787) now takes transit from Nest LLC (AS215284), confirmed over 2 runs
+2026-12-28	link_removed	Delta Telecom Ltd (AS29049) no longer takes transit from F5 Networks SARL (AS35280), confirmed over 2 runs
+2026-12-28	link_removed	Delta Telecom Ltd (AS29049) no longer takes transit from Zayo Infrastructure France SA (AS8218), confirmed over 2 runs

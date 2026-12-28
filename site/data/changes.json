@@ -1,31 +1,46 @@
 {
- "built": "2026-12-27 07:22 UTC",
+ "built": "2026-12-28 08:13 UTC",
  "window_days": 30,
  "last_run": {
-  "date": "2026-12-27",
-  "since": "2026-12-26",
+  "date": "2026-12-28",
+  "since": "2026-12-27",
   "items": [
    {
     "kind": "link_added",
-    "src": "AS200823",
-    "dst": "AS217729",
-    "text": "NEMEZIDAHOST LTD (AS217729) now takes transit from MHost LLC (AS200823), confirmed over 2 runs"
+    "src": "AS215284",
+    "dst": "AS218787",
+    "text": "ATF TELECOM GROUP LLC (AS218787) now takes transit from Nest LLC (AS215284), confirmed over 2 runs"
    },
    {
-    "kind": "link_added",
-    "src": "AS218615",
-    "dst": "AS217836",
-    "text": "Kseniia Glushkova (AS217836) now takes transit from WEYRO LTD (AS218615), confirmed over 2 runs"
+    "kind": "link_removed",
+    "src": "AS35280",
+    "dst": "AS29049",
+    "text": "Delta Telecom Ltd (AS29049) no longer takes transit from F5 Networks SARL (AS35280), confirmed over 2 runs"
    },
    {
-    "kind": "link_added",
-    "src": "AS218615",
-    "dst": "AS217860",
-    "text": "OLGA PRIBAVKINA (AS217860) now takes transit from WEYRO LTD (AS218615), confirmed over 2 runs"
+    "kind": "link_removed",
+    "src": "AS8218",
+    "dst": "AS29049",
+    "text": "Delta Telecom Ltd (AS29049) no longer takes transit from Zayo Infrastructure France SA (AS8218), confirmed over 2 runs"
    }
   ]
  },
  "recent": [
+  {
+   "date": "2026-12-28",
+   "kind": "link_removed",
+   "text": "Delta Telecom Ltd (AS29049) no longer takes transit from Zayo Infrastructure France SA (AS8218), confirmed over 2 runs"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "link_removed",
+   "text": "Delta Telecom Ltd (AS29049) no longer takes transit from F5 Networks SARL (AS35280), confirmed over 2 runs"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "link_added",
+   "text": "ATF TELECOM GROUP LLC (AS218787) now takes transit from Nest LLC (AS215284), confirmed over 2 runs"
+  },
   {
    "date": "2026-12-27",
    "kind": "link_added",
@@ -870,16 +885,6 @@
    "date": "2026-11-28",
    "kind": "asn_up",
    "text": "Azerlotereya Open Joint Stock Company (AS218079) started announcing routes"
-  },
-  {
-   "date": "2026-11-27",
-   "kind": "asn_up",
-   "text": "iLink Ltd (AS209663) started announcing routes"
-  },
-  {
-   "date": "2026-11-27",
-   "kind": "link_added",
-   "text": "SmartNet LLC (AS210824) now takes transit from Georgianairlink LLC (AS209046), confirmed over 2 runs"
   }
  ]
 }
