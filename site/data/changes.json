@@ -1,31 +1,133 @@
 {
- "built": "2026-12-28 08:13 UTC",
+ "built": "2026-12-29 08:26 UTC",
  "window_days": 30,
  "last_run": {
-  "date": "2026-12-28",
-  "since": "2026-12-27",
+  "date": "2026-12-29",
+  "since": "2026-12-28",
   "items": [
    {
     "kind": "link_added",
-    "src": "AS215284",
-    "dst": "AS218787",
-    "text": "ATF TELECOM GROUP LLC (AS218787) now takes transit from Nest LLC (AS215284), confirmed over 2 runs"
+    "src": "AS12297",
+    "dst": "AS218084",
+    "text": "Ministry of Finance of the Republic of Armenia (AS218084) now takes transit from Telecom Armenia OJSC (AS12297), confirmed over 2 runs"
+   },
+   {
+    "kind": "link_added",
+    "src": "AS201986",
+    "dst": "AS9002",
+    "text": "RETN Limited (AS9002) now takes transit from Arpinet LLC (AS201986), confirmed over 2 runs"
+   },
+   {
+    "kind": "link_added",
+    "src": "AS205112",
+    "dst": "AS8932",
+    "text": "Ucom CJSC (AS8932) now takes transit from PHILUNET GmbH (AS205112), confirmed over 2 runs"
+   },
+   {
+    "kind": "link_added",
+    "src": "AS210502",
+    "dst": "AS219209",
+    "text": "ALTAIR LLC (AS219209) now takes transit from NOVINET DOO (AS210502), confirmed over 2 runs"
+   },
+   {
+    "kind": "link_added",
+    "src": "AS212895",
+    "dst": "AS219244",
+    "text": "Sundy Systems LLC (AS219244) now takes transit from Johannes Ernst (AS212895), confirmed over 2 runs"
+   },
+   {
+    "kind": "link_added",
+    "src": "AS214757",
+    "dst": "AS219244",
+    "text": "Sundy Systems LLC (AS219244) now takes transit from Jakub Krsa (AS214757), confirmed over 2 runs"
+   },
+   {
+    "kind": "link_added",
+    "src": "AS33891",
+    "dst": "AS12297",
+    "text": "Telecom Armenia OJSC (AS12297) now takes transit from Core-Backbone GmbH (AS33891), confirmed over 2 runs"
+   },
+   {
+    "kind": "link_added",
+    "src": "AS34927",
+    "dst": "AS12297",
+    "text": "Telecom Armenia OJSC (AS12297) now takes transit from iFog GmbH (AS34927), confirmed over 2 runs"
+   },
+   {
+    "kind": "link_added",
+    "src": "AS50673",
+    "dst": "AS8932",
+    "text": "Ucom CJSC (AS8932) now takes transit from Serverius Holding B.V. (AS50673), confirmed over 2 runs"
    },
    {
     "kind": "link_removed",
-    "src": "AS35280",
-    "dst": "AS29049",
-    "text": "Delta Telecom Ltd (AS29049) no longer takes transit from F5 Networks SARL (AS35280), confirmed over 2 runs"
+    "src": "AS9002",
+    "dst": "AS201986",
+    "text": "Arpinet LLC (AS201986) no longer takes transit from RETN Limited (AS9002), confirmed over 2 runs"
    },
    {
-    "kind": "link_removed",
-    "src": "AS8218",
-    "dst": "AS29049",
-    "text": "Delta Telecom Ltd (AS29049) no longer takes transit from Zayo Infrastructure France SA (AS8218), confirmed over 2 runs"
+    "kind": "asn_down",
+    "src": "AS208081",
+    "text": "Fast Bank CJSC (AS208081) stopped announcing routes"
    }
   ]
  },
  "recent": [
+  {
+   "date": "2026-12-29",
+   "kind": "asn_down",
+   "text": "Fast Bank CJSC (AS208081) stopped announcing routes"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "link_removed",
+   "text": "Arpinet LLC (AS201986) no longer takes transit from RETN Limited (AS9002), confirmed over 2 runs"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "link_added",
+   "text": "Ucom CJSC (AS8932) now takes transit from Serverius Holding B.V. (AS50673), confirmed over 2 runs"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "link_added",
+   "text": "Telecom Armenia OJSC (AS12297) now takes transit from iFog GmbH (AS34927), confirmed over 2 runs"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "link_added",
+   "text": "Telecom Armenia OJSC (AS12297) now takes transit from Core-Backbone GmbH (AS33891), confirmed over 2 runs"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "link_added",
+   "text": "Sundy Systems LLC (AS219244) now takes transit from Jakub Krsa (AS214757), confirmed over 2 runs"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "link_added",
+   "text": "Sundy Systems LLC (AS219244) now takes transit from Johannes Ernst (AS212895), confirmed over 2 runs"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "link_added",
+   "text": "ALTAIR LLC (AS219209) now takes transit from NOVINET DOO (AS210502), confirmed over 2 runs"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "link_added",
+   "text": "Ucom CJSC (AS8932) now takes transit from PHILUNET GmbH (AS205112), confirmed over 2 runs"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "link_added",
+   "text": "RETN Limited (AS9002) now takes transit from Arpinet LLC (AS201986), confirmed over 2 runs"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "link_added",
+   "text": "Ministry of Finance of the Republic of Armenia (AS218084) now takes transit from Telecom Armenia OJSC (AS12297), confirmed over 2 runs"
+  },
   {
    "date": "2026-12-28",
    "kind": "link_removed",
@@ -880,11 +982,6 @@
    "date": "2026-11-29",
    "kind": "link_added",
    "text": "DoLifeBetter LLC (AS218702) now takes transit from GTHost (AS63023), confirmed over 2 runs"
-  },
-  {
-   "date": "2026-11-28",
-   "kind": "asn_up",
-   "text": "Azerlotereya Open Joint Stock Company (AS218079) started announcing routes"
   }
  ]
 }

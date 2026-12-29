@@ -1089,3 +1089,14 @@
 2026-12-28	link_added	ATF TELECOM GROUP LLC (AS218787) now takes transit from Nest LLC (AS215284), confirmed over 2 runs
 2026-12-28	link_removed	Delta Telecom Ltd (AS29049) no longer takes transit from F5 Networks SARL (AS35280), confirmed over 2 runs
 2026-12-28	link_removed	Delta Telecom Ltd (AS29049) no longer takes transit from Zayo Infrastructure France SA (AS8218), confirmed over 2 runs
+2026-12-29	link_added	Ministry of Finance of the Republic of Armenia (AS218084) now takes transit from Telecom Armenia OJSC (AS12297), confirmed over 2 runs
+2026-12-29	link_added	RETN Limited (AS9002) now takes transit from Arpinet LLC (AS201986), confirmed over 2 runs
+2026-12-29	link_added	Ucom CJSC (AS8932) now takes transit from PHILUNET GmbH (AS205112), confirmed over 2 runs
+2026-12-29	link_added	ALTAIR LLC (AS219209) now takes transit from NOVINET DOO (AS210502), confirmed over 2 runs
+2026-12-29	link_added	Sundy Systems LLC (AS219244) now takes transit from Johannes Ernst (AS212895), confirmed over 2 runs
+2026-12-29	link_added	Sundy Systems LLC (AS219244) now takes transit from Jakub Krsa (AS214757), confirmed over 2 runs
+2026-12-29	link_added	Telecom Armenia OJSC (AS12297) now takes transit from Core-Backbone GmbH (AS33891), confirmed over 2 runs
+2026-12-29	link_added	Telecom Armenia OJSC (AS12297) now takes transit from iFog GmbH (AS34927), confirmed over 2 runs
+2026-12-29	link_added	Ucom CJSC (AS8932) now takes transit from Serverius Holding B.V. (AS50673), confirmed over 2 runs
+2026-12-29	link_removed	Arpinet LLC (AS201986) no longer takes transit from RETN Limited (AS9002), confirmed over 2 runs
+2026-12-29	asn_down	Fast Bank CJSC (AS208081) stopped announcing routes
