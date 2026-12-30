@@ -1,78 +1,56 @@
 {
- "built": "2026-12-29 08:26 UTC",
+ "built": "2026-12-30 08:02 UTC",
  "window_days": 30,
  "last_run": {
-  "date": "2026-12-29",
-  "since": "2026-12-28",
+  "date": "2026-12-30",
+  "since": "2026-12-29",
   "items": [
    {
     "kind": "link_added",
-    "src": "AS12297",
-    "dst": "AS218084",
-    "text": "Ministry of Finance of the Republic of Armenia (AS218084) now takes transit from Telecom Armenia OJSC (AS12297), confirmed over 2 runs"
-   },
-   {
-    "kind": "link_added",
-    "src": "AS201986",
-    "dst": "AS9002",
-    "text": "RETN Limited (AS9002) now takes transit from Arpinet LLC (AS201986), confirmed over 2 runs"
-   },
-   {
-    "kind": "link_added",
-    "src": "AS205112",
-    "dst": "AS8932",
-    "text": "Ucom CJSC (AS8932) now takes transit from PHILUNET GmbH (AS205112), confirmed over 2 runs"
-   },
-   {
-    "kind": "link_added",
     "src": "AS210502",
-    "dst": "AS219209",
-    "text": "ALTAIR LLC (AS219209) now takes transit from NOVINET DOO (AS210502), confirmed over 2 runs"
+    "dst": "AS209183",
+    "text": "AkhaliNet LLC (AS209183) now takes transit from NOVINET DOO (AS210502), confirmed over 2 runs"
    },
    {
     "kind": "link_added",
-    "src": "AS212895",
-    "dst": "AS219244",
-    "text": "Sundy Systems LLC (AS219244) now takes transit from Johannes Ernst (AS212895), confirmed over 2 runs"
+    "src": "AS215348",
+    "dst": "AS212398",
+    "text": "Ministry of Environmental Protection and Agriculture of Georgia (AS212398) now takes transit from Gonet LLC Tbilisi, Georgia (AS215348), confirmed over 2 runs"
    },
    {
     "kind": "link_added",
-    "src": "AS214757",
-    "dst": "AS219244",
-    "text": "Sundy Systems LLC (AS219244) now takes transit from Jakub Krsa (AS214757), confirmed over 2 runs"
-   },
-   {
-    "kind": "link_added",
-    "src": "AS33891",
-    "dst": "AS12297",
-    "text": "Telecom Armenia OJSC (AS12297) now takes transit from Core-Backbone GmbH (AS33891), confirmed over 2 runs"
-   },
-   {
-    "kind": "link_added",
-    "src": "AS34927",
-    "dst": "AS12297",
-    "text": "Telecom Armenia OJSC (AS12297) now takes transit from iFog GmbH (AS34927), confirmed over 2 runs"
-   },
-   {
-    "kind": "link_added",
-    "src": "AS50673",
-    "dst": "AS8932",
-    "text": "Ucom CJSC (AS8932) now takes transit from Serverius Holding B.V. (AS50673), confirmed over 2 runs"
-   },
-   {
-    "kind": "link_removed",
     "src": "AS9002",
-    "dst": "AS201986",
-    "text": "Arpinet LLC (AS201986) no longer takes transit from RETN Limited (AS9002), confirmed over 2 runs"
+    "dst": "AS207057",
+    "text": "Murtazali Ustarov trading as Alius (AS207057) now takes transit from RETN Limited (AS9002), confirmed over 2 runs"
    },
    {
-    "kind": "asn_down",
-    "src": "AS208081",
-    "text": "Fast Bank CJSC (AS208081) stopped announcing routes"
+    "kind": "asn_up",
+    "src": "AS44621",
+    "text": "PE Maxim Lysenko (AS44621) started announcing routes"
    }
   ]
  },
  "recent": [
+  {
+   "date": "2026-12-30",
+   "kind": "asn_up",
+   "text": "PE Maxim Lysenko (AS44621) started announcing routes"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "link_added",
+   "text": "Murtazali Ustarov trading as Alius (AS207057) now takes transit from RETN Limited (AS9002), confirmed over 2 runs"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "link_added",
+   "text": "Ministry of Environmental Protection and Agriculture of Georgia (AS212398) now takes transit from Gonet LLC Tbilisi, Georgia (AS215348), confirmed over 2 runs"
+  },
+  {
+   "date": "2026-12-30",
+   "kind": "link_added",
+   "text": "AkhaliNet LLC (AS209183) now takes transit from NOVINET DOO (AS210502), confirmed over 2 runs"
+  },
   {
    "date": "2026-12-29",
    "kind": "asn_down",
@@ -967,21 +945,6 @@
    "date": "2026-11-30",
    "kind": "link_added",
    "text": "iLink Ltd (AS209663) now takes transit from Caucasus Online Ltd. (AS20771), confirmed over 2 runs"
-  },
-  {
-   "date": "2026-11-29",
-   "kind": "link_removed",
-   "text": "RETN Limited (AS9002) no longer takes transit from Arpinet LLC (AS201986), confirmed over 2 runs"
-  },
-  {
-   "date": "2026-11-29",
-   "kind": "link_added",
-   "text": "Arpinet LLC (AS201986) now takes transit from RETN Limited (AS9002), confirmed over 2 runs"
-  },
-  {
-   "date": "2026-11-29",
-   "kind": "link_added",
-   "text": "DoLifeBetter LLC (AS218702) now takes transit from GTHost (AS63023), confirmed over 2 runs"
   }
  ]
 }
