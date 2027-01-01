@@ -1,19 +1,109 @@
 {
- "built": "2026-12-31 08:04 UTC",
+ "built": "2027-01-01 08:28 UTC",
  "window_days": 30,
  "last_run": {
-  "date": "2026-12-31",
-  "since": "2026-12-30",
+  "date": "2027-01-01",
+  "since": "2026-12-31",
   "items": [
    {
     "kind": "link_added",
-    "src": "AS203971",
-    "dst": "AS215284",
-    "text": "Nest LLC (AS215284) now takes transit from AzFiberNet LLC (AS203971), confirmed over 2 runs"
+    "src": "AS15958",
+    "dst": "AS12297",
+    "text": "Telecom Armenia OJSC (AS12297) now takes transit from CETIN Ltd. Belgrade (AS15958), confirmed over 2 runs"
+   },
+   {
+    "kind": "link_added",
+    "src": "AS214762",
+    "dst": "AS219244",
+    "text": "Sundy Systems LLC (AS219244) now takes transit from Sebastian Stefanek trading as MatHost.eu (AS214762), confirmed over 2 runs"
+   },
+   {
+    "kind": "link_added",
+    "src": "AS34019",
+    "dst": "AS43733",
+    "text": "Viva Armenia CJSC (AS43733) now takes transit from Hivane Association (AS34019), confirmed over 2 runs"
+   },
+   {
+    "kind": "link_removed",
+    "src": "AS22356",
+    "dst": "AS12297",
+    "text": "Telecom Armenia OJSC (AS12297) no longer takes transit from Durand do Brasil Ltda (AS22356), confirmed over 2 runs"
+   },
+   {
+    "kind": "link_removed",
+    "src": "AS22356",
+    "dst": "AS8932",
+    "text": "Ucom CJSC (AS8932) no longer takes transit from Durand do Brasil Ltda (AS22356), confirmed over 2 runs"
+   },
+   {
+    "kind": "link_removed",
+    "src": "AS37497",
+    "dst": "AS8932",
+    "text": "Ucom CJSC (AS8932) no longer takes transit from Network Platforms (PTY) LTD (AS37497), confirmed over 2 runs"
+   },
+   {
+    "kind": "asn_up",
+    "src": "AS215590",
+    "text": "Global Data Bridge LLC (AS215590) started announcing routes"
+   },
+   {
+    "kind": "asn_up",
+    "src": "AS49418",
+    "text": "NEWINFO SYSTEMS GLOBAL LLC (AS49418) started announcing routes"
+   },
+   {
+    "kind": "asn_up",
+    "src": "AS56802",
+    "text": "Global Data Bridge LLC (AS56802) started announcing routes"
    }
   ]
  },
  "recent": [
+  {
+   "date": "2027-01-01",
+   "kind": "asn_up",
+   "text": "Global Data Bridge LLC (AS56802) started announcing routes"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "asn_up",
+   "text": "NEWINFO SYSTEMS GLOBAL LLC (AS49418) started announcing routes"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "asn_up",
+   "text": "Global Data Bridge LLC (AS215590) started announcing routes"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "link_removed",
+   "text": "Ucom CJSC (AS8932) no longer takes transit from Network Platforms (PTY) LTD (AS37497), confirmed over 2 runs"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "link_removed",
+   "text": "Ucom CJSC (AS8932) no longer takes transit from Durand do Brasil Ltda (AS22356), confirmed over 2 runs"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "link_removed",
+   "text": "Telecom Armenia OJSC (AS12297) no longer takes transit from Durand do Brasil Ltda (AS22356), confirmed over 2 runs"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "link_added",
+   "text": "Viva Armenia CJSC (AS43733) now takes transit from Hivane Association (AS34019), confirmed over 2 runs"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "link_added",
+   "text": "Sundy Systems LLC (AS219244) now takes transit from Sebastian Stefanek trading as MatHost.eu (AS214762), confirmed over 2 runs"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "link_added",
+   "text": "Telecom Armenia OJSC (AS12297) now takes transit from CETIN Ltd. Belgrade (AS15958), confirmed over 2 runs"
+  },
   {
    "date": "2026-12-31",
    "kind": "link_added",
@@ -888,41 +978,6 @@
    "date": "2026-12-02",
    "kind": "link_added",
    "text": "Ucom CJSC (AS8932) now takes transit from NTS workspace AG (AS15576), confirmed over 2 runs"
-  },
-  {
-   "date": "2026-12-01",
-   "kind": "asn_new",
-   "text": "New ASN in the list: LLC CLICKUSTA (AS217951)"
-  },
-  {
-   "date": "2026-12-01",
-   "kind": "link_removed",
-   "text": "Delta Telecom Ltd (AS29049) no longer takes transit from Datacamp Limited (AS60068), confirmed over 2 runs"
-  },
-  {
-   "date": "2026-12-01",
-   "kind": "link_removed",
-   "text": "Delta Telecom Ltd (AS29049) no longer takes transit from Nessus GmbH (AS47692), confirmed over 2 runs"
-  },
-  {
-   "date": "2026-12-01",
-   "kind": "link_removed",
-   "text": "Nariman Mammadov (AS218346) no longer takes transit from Furkan Kasap trading as Phoenix Sunucum Internet Hizmetleri (AS213958), confirmed over 2 runs"
-  },
-  {
-   "date": "2026-12-01",
-   "kind": "link_removed",
-   "text": "Delta Telecom Ltd (AS29049) no longer takes transit from SURF B.V. (AS1103), confirmed over 2 runs"
-  },
-  {
-   "date": "2026-12-01",
-   "kind": "link_added",
-   "text": "Azertelecom LLC (AS196925) now takes transit from Core-Backbone GmbH (AS33891), confirmed over 2 runs"
-  },
-  {
-   "date": "2026-12-01",
-   "kind": "link_added",
-   "text": "Azerlotereya Open Joint Stock Company (AS218079) now takes transit from TurkNet Iletisim Hizmetleri A.S. (AS12735), confirmed over 2 runs"
   }
  ]
 }

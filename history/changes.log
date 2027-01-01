@@ -1105,3 +1105,12 @@
 2026-12-30	link_added	Murtazali Ustarov trading as Alius (AS207057) now takes transit from RETN Limited (AS9002), confirmed over 2 runs
 2026-12-30	asn_up	PE Maxim Lysenko (AS44621) started announcing routes
 2026-12-31	link_added	Nest LLC (AS215284) now takes transit from AzFiberNet LLC (AS203971), confirmed over 2 runs
+2027-01-01	link_added	Telecom Armenia OJSC (AS12297) now takes transit from CETIN Ltd. Belgrade (AS15958), confirmed over 2 runs
+2027-01-01	link_added	Sundy Systems LLC (AS219244) now takes transit from Sebastian Stefanek trading as MatHost.eu (AS214762), confirmed over 2 runs
+2027-01-01	link_added	Viva Armenia CJSC (AS43733) now takes transit from Hivane Association (AS34019), confirmed over 2 runs
+2027-01-01	link_removed	Telecom Armenia OJSC (AS12297) no longer takes transit from Durand do Brasil Ltda (AS22356), confirmed over 2 runs
+2027-01-01	link_removed	Ucom CJSC (AS8932) no longer takes transit from Durand do Brasil Ltda (AS22356), confirmed over 2 runs
+2027-01-01	link_removed	Ucom CJSC (AS8932) no longer takes transit from Network Platforms (PTY) LTD (AS37497), confirmed over 2 runs
+2027-01-01	asn_up	Global Data Bridge LLC (AS215590) started announcing routes
+2027-01-01	asn_up	NEWINFO SYSTEMS GLOBAL LLC (AS49418) started announcing routes
+2027-01-01	asn_up	Global Data Bridge LLC (AS56802) started announcing routes
