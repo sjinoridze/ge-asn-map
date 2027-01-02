@@ -1114,3 +1114,5 @@
 2027-01-01	asn_up	Global Data Bridge LLC (AS215590) started announcing routes
 2027-01-01	asn_up	NEWINFO SYSTEMS GLOBAL LLC (AS49418) started announcing routes
 2027-01-01	asn_up	Global Data Bridge LLC (AS56802) started announcing routes
+2027-01-02	link_added	PE Maxim Lysenko (AS44621) now takes transit from SIA VEESP (AS42532), confirmed over 2 runs
+2027-01-02	link_added	NORTHERN TRANSIT SYSTEMS LTD (AS217775) now takes transit from PE Maxim Lysenko (AS44621), confirmed over 2 runs

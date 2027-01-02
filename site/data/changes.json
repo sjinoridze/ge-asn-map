@@ -1,64 +1,35 @@
 {
- "built": "2027-01-01 08:28 UTC",
+ "built": "2027-01-02 07:53 UTC",
  "window_days": 30,
  "last_run": {
-  "date": "2027-01-01",
-  "since": "2026-12-31",
+  "date": "2027-01-02",
+  "since": "2027-01-01",
   "items": [
    {
     "kind": "link_added",
-    "src": "AS15958",
-    "dst": "AS12297",
-    "text": "Telecom Armenia OJSC (AS12297) now takes transit from CETIN Ltd. Belgrade (AS15958), confirmed over 2 runs"
+    "src": "AS42532",
+    "dst": "AS44621",
+    "text": "PE Maxim Lysenko (AS44621) now takes transit from SIA VEESP (AS42532), confirmed over 2 runs"
    },
    {
     "kind": "link_added",
-    "src": "AS214762",
-    "dst": "AS219244",
-    "text": "Sundy Systems LLC (AS219244) now takes transit from Sebastian Stefanek trading as MatHost.eu (AS214762), confirmed over 2 runs"
-   },
-   {
-    "kind": "link_added",
-    "src": "AS34019",
-    "dst": "AS43733",
-    "text": "Viva Armenia CJSC (AS43733) now takes transit from Hivane Association (AS34019), confirmed over 2 runs"
-   },
-   {
-    "kind": "link_removed",
-    "src": "AS22356",
-    "dst": "AS12297",
-    "text": "Telecom Armenia OJSC (AS12297) no longer takes transit from Durand do Brasil Ltda (AS22356), confirmed over 2 runs"
-   },
-   {
-    "kind": "link_removed",
-    "src": "AS22356",
-    "dst": "AS8932",
-    "text": "Ucom CJSC (AS8932) no longer takes transit from Durand do Brasil Ltda (AS22356), confirmed over 2 runs"
-   },
-   {
-    "kind": "link_removed",
-    "src": "AS37497",
-    "dst": "AS8932",
-    "text": "Ucom CJSC (AS8932) no longer takes transit from Network Platforms (PTY) LTD (AS37497), confirmed over 2 runs"
-   },
-   {
-    "kind": "asn_up",
-    "src": "AS215590",
-    "text": "Global Data Bridge LLC (AS215590) started announcing routes"
-   },
-   {
-    "kind": "asn_up",
-    "src": "AS49418",
-    "text": "NEWINFO SYSTEMS GLOBAL LLC (AS49418) started announcing routes"
-   },
-   {
-    "kind": "asn_up",
-    "src": "AS56802",
-    "text": "Global Data Bridge LLC (AS56802) started announcing routes"
+    "src": "AS44621",
+    "dst": "AS217775",
+    "text": "NORTHERN TRANSIT SYSTEMS LTD (AS217775) now takes transit from PE Maxim Lysenko (AS44621), confirmed over 2 runs"
    }
   ]
  },
  "recent": [
+  {
+   "date": "2027-01-02",
+   "kind": "link_added",
+   "text": "NORTHERN TRANSIT SYSTEMS LTD (AS217775) now takes transit from PE Maxim Lysenko (AS44621), confirmed over 2 runs"
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "link_added",
+   "text": "PE Maxim Lysenko (AS44621) now takes transit from SIA VEESP (AS42532), confirmed over 2 runs"
+  },
   {
    "date": "2027-01-01",
    "kind": "asn_up",
@@ -963,21 +934,6 @@
    "date": "2026-12-04",
    "kind": "link_added",
    "text": "Nariman Mammadov (AS218346) now takes transit from Johannes Ernst (AS212895), confirmed over 2 runs"
-  },
-  {
-   "date": "2026-12-02",
-   "kind": "asn_up",
-   "text": "Information Systems Authority State Body (AS217965) started announcing routes"
-  },
-  {
-   "date": "2026-12-02",
-   "kind": "asn_new",
-   "text": "New ASN in the list: APPA TECH LLC (AS217924)"
-  },
-  {
-   "date": "2026-12-02",
-   "kind": "link_added",
-   "text": "Ucom CJSC (AS8932) now takes transit from NTS workspace AG (AS15576), confirmed over 2 runs"
   }
  ]
 }
